@@ -595,6 +595,7 @@ https://view.asiae.co.kr/article/2026112610514336816
 https://view.asiae.co.kr/article/2026112620272554949
 https://view.asiae.co.kr/article/2026112707240898187
 https://view.asiae.co.kr/article/2026112708492595032
+https://view.asiae.co.kr/article/2026112709410895402
 https://view.asiae.co.kr/article/2026112712131357159
 https://view.asiae.co.kr/article/2026112714115053841
 https://view.asiae.co.kr/article/2026112718395412529
@@ -737,6 +738,7 @@ https://www.businesspost.co.kr/BP?command=article_view&num=452759
 https://www.businesspost.co.kr/BP?command=article_view&num=452810
 https://www.businesspost.co.kr/BP?command=article_view&num=452904
 https://www.businesspost.co.kr/BP?command=article_view&num=452955
+https://www.businesspost.co.kr/BP?command=article_view&num=453028
 https://www.businesspost.co.kr/BP?command=article_view&num=453076
 https://www.businesspost.co.kr/BP?command=article_view&num=453087
 https://www.businesspost.co.kr/BP?command=article_view&num=453088
@@ -1441,6 +1443,7 @@ https://www.mediawatch.kr/news/article.html?no=261848
 https://www.mediawatch.kr/news/article.html?no=261900
 https://www.medicopharma.co.kr/news/articleView.html?idxno=70571
 https://www.medigatenews.com/news/495262455
+https://www.medipana.com/news/articleView.html?idxno=422874
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565355506730
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574906756828
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594794781010
@@ -1692,6 +1695,7 @@ https://www.newsway.co.kr/news/view?ud=2026112418233828619
 https://www.newsway.co.kr/news/view?ud=2026112509255160578
 https://www.newsway.co.kr/news/view?ud=2026112612140262080
 https://www.newsway.co.kr/news/view?ud=2026112714372673734
+https://www.newsway.co.kr/news/view?ud=2026112715553110372
 https://www.newsway.co.kr/news/view?ud=2026112814150550632
 https://www.newswhoplus.com/news/articleView.html?idxno=75054
 https://www.newsworker.co.kr/news/articleView.html?idxno=514991
@@ -2171,6 +2175,8 @@ https://www.yna.co.kr/view/AKR20261126157100003?input=1195m
 https://www.yna.co.kr/view/AKR20261126174000053?input=1195m
 https://www.yna.co.kr/view/AKR20261127043500003?input=1195m
 https://www.yna.co.kr/view/AKR20261127070800008?input=1195m
+https://www.yna.co.kr/view/AKR20261127101700003?input=1195m
+https://www.yna.co.kr/view/AKR20261128025800008?input=1195m
 https://www.youngnong.co.kr/news/articleView.html?idxno=71977
 https://www.youthdaily.co.kr/news/article.html?no=230002
 https://www.youthdaily.co.kr/news/article.html?no=230169

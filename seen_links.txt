@@ -1078,7 +1078,9 @@ https://www.g-enews.com/view.php?ud=202611251404444087923c501012_1
 https://www.g-enews.com/view.php?ud=202611270811168704923c501012_1
 https://www.g-enews.com/view.php?ud=2026112716084767052aa6f4cdad_1
 https://www.g-enews.com/view.php?ud=202611271929198047fbbec65dfb_1
+https://www.g-enews.com/view.php?ud=2026112816500271130c8c1c064d_1
 https://www.g-enews.com/view.php?ud=202611281828217905fbbec65dfb_1
+https://www.g-enews.com/view.php?ud=202611282121315837fbbec65dfb_1
 https://www.gametoc.co.kr/news/articleView.html?idxno=113308
 https://www.gamevu.co.kr/news/articleView.html?idxno=62463
 https://www.gasnews.com/news/articleView.html?idxno=127905
@@ -1563,6 +1565,7 @@ https://www.news2day.co.kr/article/20261121500007
 https://www.news2day.co.kr/article/20261123500064
 https://www.news2day.co.kr/article/20261123500296
 https://www.news2day.co.kr/article/20261124500101
+https://www.news2day.co.kr/article/20261126500015
 https://www.news2day.co.kr/article/20261126500030
 https://www.news2day.co.kr/article/20261126500070
 https://www.news2day.co.kr/article/20261126500353
@@ -1712,6 +1715,7 @@ https://www.nocutnews.co.kr/news/6611191?utm_source=naver&utm_medium=article&utm
 https://www.nocutnews.co.kr/news/6611191?utm_source=naver&utm_medium=article&utm_campaign=20261123165251
 https://www.nocutnews.co.kr/news/6611942?utm_source=naver&utm_medium=article&utm_campaign=20261125050110
 https://www.nocutnews.co.kr/news/6612118?utm_source=naver&utm_medium=article&utm_campaign=20261125064610
+https://www.nocutnews.co.kr/news/6614064?utm_source=naver&utm_medium=article&utm_campaign=20261129050058
 https://www.nspna.com/news/?mode=view&newsid=837516
 https://www.ntoday.co.kr/news/articleView.html?idxno=131021
 https://www.ntoday.co.kr/news/articleView.html?idxno=131203

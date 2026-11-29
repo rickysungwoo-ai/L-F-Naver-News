@@ -476,6 +476,8 @@ https://economist.co.kr/article/view/ecn202611240039
 https://economist.co.kr/article/view/ecn202611240052
 https://economychosun.com/site/data/html_dir/2026/11/15/2026111500012.html
 https://economychosun.com/site/data/html_dir/2026/11/15/2026111500020.html
+https://economychosun.com/site/data/html_dir/2026/11/23/2026112300015.html
+https://economychosun.com/site/data/html_dir/2026/11/23/2026112300017.html
 https://futurechosun.com/?p=167191
 https://futurechosun.com/?p=167202
 https://futurechosun.com/?p=167541
@@ -677,6 +679,7 @@ https://www.apnews.kr/news/articleView.html?idxno=3053405
 https://www.apnews.kr/news/articleView.html?idxno=3053415
 https://www.apnews.kr/news/articleView.html?idxno=3053437
 https://www.apnews.kr/news/articleView.html?idxno=3053458
+https://www.apnews.kr/news/articleView.html?idxno=3053681
 https://www.asiaa.co.kr/news/articleView.html?idxno=271802
 https://www.asiatime.co.kr/article/20261119500302
 https://www.asiatime.co.kr/article/20261124500044
@@ -1702,6 +1705,7 @@ https://www.newsclaim.co.kr/news/articleView.html?idxno=3083992
 https://www.newsclaim.co.kr/news/articleView.html?idxno=3084172
 https://www.newsclaim.co.kr/news/articleView.html?idxno=3084275
 https://www.newsclaim.co.kr/news/articleView.html?idxno=3084484
+https://www.newsfreezone.co.kr/news/articleView.html?idxno=717845
 https://www.newsfreezone.co.kr/news/articleView.html?idxno=720648
 https://www.newsfreezone.co.kr/news/articleView.html?idxno=721172
 https://www.newsfreezone.co.kr/news/articleView.html?idxno=721858

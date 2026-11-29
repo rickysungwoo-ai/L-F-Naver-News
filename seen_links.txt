@@ -376,6 +376,7 @@ http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611210022&t=NN
 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611220004&t=NN
 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611240147&t=NN
 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611240161&t=NN
+http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611270003&t=NN
 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611270033&t=NN
 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611270130&t=NN
 http://www.yonhapnewstv.co.kr/news/AKR20261126112417ZN3
@@ -1426,6 +1427,7 @@ https://www.kmib.co.kr/article/20261124502024
 https://www.kmib.co.kr/article/20261127500224
 https://www.kmib.co.kr/article/20261129500411
 https://www.kmib.co.kr/article/20261129501112
+https://www.knnews.co.kr/news/articleView.php?idxno=1556157
 https://www.koreareport.co.kr/news/articleView.html?idxno=54876
 https://www.koreareport.co.kr/news/articleView.html?idxno=54920
 https://www.koreareport.co.kr/news/articleView.html?idxno=54937
@@ -1923,6 +1925,7 @@ https://www.pinpointnews.co.kr/news/articleView.html?idxno=509277
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509290
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509291
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509329
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=509349
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326666
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326717
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326845
@@ -2152,6 +2155,7 @@ https://www.thelec.kr/news/articleView.html?idxno=65723
 https://www.thelec.kr/news/articleView.html?idxno=65765
 https://www.thelec.kr/news/articleView.html?idxno=65893
 https://www.thelec.kr/news/articleView.html?idxno=65909
+https://www.thelec.kr/news/articleView.html?idxno=66038
 https://www.thepowernews.co.kr/view.php?ud=202611250959164539de3f0aa1be_7
 https://www.thepublic.kr/news/articleView.html?idxno=327789
 https://www.thepublic.kr/news/articleView.html?idxno=327792

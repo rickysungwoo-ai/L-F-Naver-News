@@ -9,6 +9,7 @@ http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261125&S
 http://sateconomy.co.kr/news/view/1065549960059430
 http://sateconomy.co.kr/news/view/1065587154749150
 http://sateconomy.co.kr/news/view/1065593982025801
+http://sateconomy.co.kr/news/view/1065608528294860
 http://sateconomy.co.kr/news/view/1065617396056676
 http://www.00news.co.kr/news/articleView.html?idxno=108394
 http://www.4th.kr/news/articleView.html?idxno=2122280
@@ -139,6 +140,7 @@ http://www.hansbiz.co.kr/news/articleView.html?idxno=887882
 http://www.hansbiz.co.kr/news/articleView.html?idxno=887886
 http://www.hansbiz.co.kr/news/articleView.html?idxno=888153
 http://www.hansbiz.co.kr/news/articleView.html?idxno=888154
+http://www.hansbiz.co.kr/news/articleView.html?idxno=888376
 http://www.ifs.or.kr/bbs/board.php?bo_table=research&wr_id=11407
 http://www.ikld.kr/news/articleView.html?idxno=344593
 http://www.ikpnews.net/news/articleView.html?idxno=72094
@@ -1562,6 +1564,7 @@ https://www.mk.co.kr/article/12221019
 https://www.mk.co.kr/article/12221029
 https://www.mk.co.kr/article/12221032
 https://www.mk.co.kr/article/12221173
+https://www.mk.co.kr/article/12221209
 https://www.moneystorm.kr/news/articleView.html?idxno=8605
 https://www.moneystorm.kr/news/articleView.html?idxno=8626
 https://www.moneystorm.kr/news/articleView.html?idxno=8649

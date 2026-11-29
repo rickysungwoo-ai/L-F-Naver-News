@@ -1124,6 +1124,7 @@ https://www.fntoday.co.kr/news/articleView.html?idxno=400029
 https://www.fntoday.co.kr/news/articleView.html?idxno=400114
 https://www.fntoday.co.kr/news/articleView.html?idxno=400160
 https://www.ftimes.kr/news/articleView.html?idxno=41363
+https://www.ftimes.kr/news/articleView.html?idxno=41419
 https://www.g-enews.com/view.php?ud=2026111821351543629a1f309431_1
 https://www.g-enews.com/view.php?ud=202611190838536898906806b77b_1
 https://www.g-enews.com/view.php?ud=2026111914561818913084322ec9_1
@@ -1954,6 +1955,7 @@ https://www.ppss.kr/news/articleView.html?idxno=322183
 https://www.ppss.kr/news/articleView.html?idxno=322329
 https://www.ppss.kr/news/articleView.html?idxno=322599
 https://www.ppss.kr/news/articleView.html?idxno=323428
+https://www.ppss.kr/news/articleView.html?idxno=323669
 https://www.pressian.com/pages/articles/2026112118115186369?utm_source=naver&utm_medium=search
 https://www.pressian.com/pages/articles/2026112315562475365?utm_source=naver&utm_medium=search
 https://www.pressian.com/pages/articles/2026112417093992673?utm_source=naver&utm_medium=search
@@ -2236,6 +2238,7 @@ https://www.vegannews.co.kr/news/article.html?no=410440
 https://www.vegannews.co.kr/news/article.html?no=410598
 https://www.vegannews.co.kr/news/article.html?no=411731
 https://www.vegannews.co.kr/news/article.html?no=411832
+https://www.vegannews.co.kr/news/article.html?no=413531
 https://www.veritas-a.com/news/articleView.html?idxno=638332
 https://www.veritas-a.com/news/articleView.html?idxno=639396
 https://www.viva100.com/article/20261119500424

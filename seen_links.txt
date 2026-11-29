@@ -921,8 +921,11 @@ https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611241150378350358
 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611241319583570369
 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611242242562860466
 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611251339103900584
+https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611261407224020799
 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611262137541180884
+https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271828419710009
 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291016596050065
+https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291138484170074
 https://www.donga.com/news/Economy/article/all/20261119/135056627/2
 https://www.donga.com/news/Economy/article/all/20261120/135058851/1
 https://www.donga.com/news/Economy/article/all/20261120/135059714/1
@@ -1068,6 +1071,7 @@ https://www.etoday.co.kr/news/view/2653595
 https://www.etoday.co.kr/news/view/2653693
 https://www.etoday.co.kr/news/view/2653697
 https://www.etoday.co.kr/news/view/2653715
+https://www.etoday.co.kr/news/view/2653842
 https://www.etoday.co.kr/news/view/2654283
 https://www.fetv.co.kr/news/articleView.html?idxno=314213
 https://www.fetv.co.kr/news/articleView.html?idxno=314365
@@ -1111,6 +1115,7 @@ https://www.fnnews.com/news/202611251359233198
 https://www.fnnews.com/news/202611251817107586
 https://www.fnnews.com/news/202611261831194470
 https://www.fnnews.com/news/202611270810258928
+https://www.fnnews.com/news/202611271054557613
 https://www.fnnews.com/news/202611271557237153
 https://www.fnnews.com/news/202611271608163725
 https://www.fnnews.com/news/202611281215588726
@@ -1212,6 +1217,7 @@ https://www.hani.co.kr/arti/sports/baseball/1288491.html
 https://www.hankookilbo.com/news/article/A2026112009220003675?did=NA
 https://www.hankookilbo.com/news/article/A2026112213410000698?did=NA
 https://www.hankookilbo.com/news/article/A2026112717550000391?did=NA
+https://www.hankookilbo.com/news/article/A2026112718020004557?did=NA
 https://www.hankyung.com/article/2026111855481
 https://www.hankyung.com/article/2026111980736
 https://www.hankyung.com/article/2026111981301
@@ -1667,6 +1673,7 @@ https://www.news1.kr/industry/general-industry/6366163
 https://www.news1.kr/industry/general-industry/6369519
 https://www.news1.kr/it-science/cc-newmedia/6361809
 https://www.news1.kr/it-science/internet-platform/6368621
+https://www.news1.kr/it-science/internet-platform/6368883
 https://www.news1.kr/local/daegu-gyeongbuk/6362926
 https://www.news1.kr/local/gwangju-jeonnam/6364390
 https://www.news1.kr/society/court-prosecution/6363437
@@ -1757,6 +1764,7 @@ https://www.newsis.com/view/NISX20261127_0003886029
 https://www.newsis.com/view/NISX20261127_0003886031
 https://www.newsis.com/view/NISX20261128_0003887109
 https://www.newsis.com/view/NISX20261129_0003887377
+https://www.newsis.com/view/NISX20261129_0003887692
 https://www.newspenguin.com/news/articleView.html?idxno=22505
 https://www.newspim.com/news/view/20261118000541
 https://www.newspim.com/news/view/20261118001124
@@ -2072,6 +2080,7 @@ https://www.sidae.com/article/2026112311071982583
 https://www.sidae.com/article/2026112509253937266
 https://www.sidae.com/article/2026112516005585838
 https://www.sidae.com/article/2026112711065557559
+https://www.sidae.com/article/2026112715005526910
 https://www.sisajournal-e.com/news/articleView.html?idxno=425202
 https://www.sisajournal-e.com/news/articleView.html?idxno=425219
 https://www.sisajournal-e.com/news/articleView.html?idxno=425226

@@ -502,6 +502,7 @@ https://kpenews.com/View.aspx?No=4334308
 https://kr.aving.net/news/articleView.html?idxno=1817187
 https://m.sports.naver.com/basketball/article/065/0000305251
 https://m.sports.naver.com/basketball/article/065/0000305332
+https://m.sports.naver.com/basketball/article/065/0000305361
 https://magazine.hankyung.com/business/article/202611169078b
 https://magazine.hankyung.com/business/article/202611246585b
 https://magazine.hankyung.com/business/article/202611246835b
@@ -1240,6 +1241,8 @@ https://www.huffingtonpost.kr/article/262374
 https://www.huffingtonpost.kr/article/262475
 https://www.ibabynews.com/news/articleView.html?idxno=157130
 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562142
+https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562150
+https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562174
 https://www.idaegu.co.kr/news/articleView.html?idxno=565756
 https://www.idaegu.co.kr/news/articleView.html?idxno=566091
 https://www.idaegu.co.kr/news/articleView.html?idxno=566102
@@ -1420,6 +1423,7 @@ https://www.kmib.co.kr/article/20261122501212
 https://www.kmib.co.kr/article/20261124502024
 https://www.kmib.co.kr/article/20261127500224
 https://www.kmib.co.kr/article/20261129500411
+https://www.kmib.co.kr/article/20261129501112
 https://www.koreareport.co.kr/news/articleView.html?idxno=54876
 https://www.koreareport.co.kr/news/articleView.html?idxno=54920
 https://www.koreareport.co.kr/news/articleView.html?idxno=54937

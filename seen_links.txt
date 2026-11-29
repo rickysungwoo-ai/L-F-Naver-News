@@ -646,6 +646,7 @@ https://weekly.hankooki.com/news/articleView.html?idxno=7195426
 https://weekly.khan.co.kr/article/202611230600031
 https://weekly.khan.co.kr/article/202611281549001
 https://weekly.khan.co.kr/article/202611282201001
+https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102484
 https://www.1conomynews.co.kr/news/articleView.html?idxno=51651
 https://www.aitimes.kr/news/articleView.html?idxno=42810
 https://www.ajunews.com/view/20261119005308643
@@ -680,6 +681,7 @@ https://www.apnews.kr/news/articleView.html?idxno=3053415
 https://www.apnews.kr/news/articleView.html?idxno=3053437
 https://www.apnews.kr/news/articleView.html?idxno=3053458
 https://www.apnews.kr/news/articleView.html?idxno=3053681
+https://www.apnews.kr/news/articleView.html?idxno=3053683
 https://www.asiaa.co.kr/news/articleView.html?idxno=271802
 https://www.asiatime.co.kr/article/20261119500302
 https://www.asiatime.co.kr/article/20261124500044
@@ -933,6 +935,7 @@ https://www.donga.com/news/Economy/article/all/20261124/135083431/2
 https://www.donga.com/news/Economy/article/all/20261129/135110977/2
 https://www.donga.com/news/Health/article/all/20261123/135077228/1
 https://www.donga.com/news/Politics/article/all/20261129/135109087/1
+https://www.donga.com/news/Politics/article/all/20261130/135111915/2
 https://www.donga.com/news/Society/article/all/20261119/135053259/1
 https://www.donga.com/news/Society/article/all/20261119/135056979/2
 https://www.donga.com/news/Society/article/all/20261123/135074509/1
@@ -1163,6 +1166,7 @@ https://www.gasnews.com/news/articleView.html?idxno=127905
 https://www.geconomy.co.kr/news/article.html?no=325939
 https://www.geconomy.co.kr/news/article.html?no=326075
 https://www.geconomy.co.kr/news/article.html?no=326096
+https://www.geconomy.co.kr/news/article.html?no=326253
 https://www.getnews.co.kr/news/articleView.html?idxno=887802
 https://www.getnews.co.kr/news/articleView.html?idxno=887956
 https://www.getnews.co.kr/news/articleView.html?idxno=887978
@@ -1206,6 +1210,8 @@ https://www.gukjenews.com/news/articleView.html?idxno=3761194
 https://www.gukjenews.com/news/articleView.html?idxno=3766389
 https://www.hani.co.kr/arti/sports/baseball/1288491.html
 https://www.hankookilbo.com/news/article/A2026112009220003675?did=NA
+https://www.hankookilbo.com/news/article/A2026112213410000698?did=NA
+https://www.hankookilbo.com/news/article/A2026112717550000391?did=NA
 https://www.hankyung.com/article/2026111855481
 https://www.hankyung.com/article/2026111980736
 https://www.hankyung.com/article/2026111981301

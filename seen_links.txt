@@ -833,6 +833,7 @@ https://www.chosun.com/economy/tech_it/2026/11/24/PTTI6HYFDNGDDLMAYKPO3B4YKA/?ut
 https://www.chosun.com/economy/tech_it/2026/11/25/53BEBHRDGJHNTH2IRFH5ZEN7YY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/tech_it/2026/11/25/6WSNUEADOBH4LJYZW4CGSJA3SQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/tech_it/2026/11/26/TZDYU4LEIVD5BPTFR3E2KNA5WQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+https://www.chosun.com/international/international_general/2026/11/30/UM4PFS2YGNB23DDA3XT3S6ABI4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/national/court_law/2026/11/24/75RUEFF4ZFCA3L57RL45MPU2AY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/national/court_law/2026/11/25/HTMX3UHFBVAZNKIAFQ66RUYZOE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/sports/basketball/2026/11/21/6NXGZT3WQVC6NA5LVOALLDFFLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -926,6 +927,7 @@ https://www.donga.com/news/Economy/article/all/20261122/135067925/1
 https://www.donga.com/news/Economy/article/all/20261122/135068708/2
 https://www.donga.com/news/Economy/article/all/20261123/135070403/2
 https://www.donga.com/news/Economy/article/all/20261124/135083431/2
+https://www.donga.com/news/Economy/article/all/20261129/135110977/2
 https://www.donga.com/news/Health/article/all/20261123/135077228/1
 https://www.donga.com/news/Politics/article/all/20261129/135109087/1
 https://www.donga.com/news/Society/article/all/20261119/135053259/1
@@ -1385,6 +1387,7 @@ https://www.junggi.co.kr/news/articleView.html?idxno=38607
 https://www.junggi.co.kr/news/articleView.html?idxno=38677
 https://www.kado.net/news/articleView.html?idxno=2087308
 https://www.kado.net/news/articleView.html?idxno=2087399
+https://www.kado.net/news/articleView.html?idxno=2088011
 https://www.kbmaeil.com/article/20261117500367
 https://www.kbmaeil.com/article/20261118500474
 https://www.kbmaeil.com/article/20261119500758
@@ -1431,6 +1434,7 @@ https://www.kmib.co.kr/article/20261124502024
 https://www.kmib.co.kr/article/20261127500224
 https://www.kmib.co.kr/article/20261129500411
 https://www.kmib.co.kr/article/20261129501112
+https://www.kmib.co.kr/article/20261129501516
 https://www.knnews.co.kr/news/articleView.php?idxno=1556157
 https://www.koreareport.co.kr/news/articleView.html?idxno=54876
 https://www.koreareport.co.kr/news/articleView.html?idxno=54920
@@ -1450,6 +1454,7 @@ https://www.ksilbo.co.kr/news/articleView.html?idxno=1073615
 https://www.ksilbo.co.kr/news/articleView.html?idxno=1073619
 https://www.ksilbo.co.kr/news/articleView.html?idxno=1073620
 https://www.ksilbo.co.kr/news/articleView.html?idxno=1073741
+https://www.ksilbo.co.kr/news/articleView.html?idxno=1073888
 https://www.ksmnews.co.kr/news/view.php?idx=630224
 https://www.ksmnews.co.kr/news/view.php?idx=630568
 https://www.kukinews.com/article/view/kuk202611170215

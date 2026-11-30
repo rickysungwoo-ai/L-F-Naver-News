@@ -42,6 +42,8 @@ http://www.cctimes.kr/news/articleView.html?idxno=938223
 http://www.cctimes.kr/news/articleView.html?idxno=939183
 http://www.cctimes.kr/news/articleView.html?idxno=939195
 http://www.cctimes.kr/news/articleView.html?idxno=939445
+http://www.cctimes.kr/news/articleView.html?idxno=939888
+http://www.cctimes.kr/news/articleView.html?idxno=939893
 http://www.choicenews.co.kr/news/articleView.html?idxno=173342
 http://www.choicenews.co.kr/news/articleView.html?idxno=173373
 http://www.choicenews.co.kr/news/articleView.html?idxno=173434
@@ -233,12 +235,14 @@ http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.2200400
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
 http://www.ktnews.com/news/articleView.html?idxno=150418
+http://www.kwangju.co.kr/article.php?aid=1796038800805875277
 http://www.lak.co.kr/news/boardview.php?id=24380
 http://www.lkp.news/news/articleView.html?idxno=86237
 http://www.lkp.news/news/articleView.html?idxno=86261
 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5232519
 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5232907
 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5232960
+http://www.mdilbo.com/detail/ilgftp/760996
 http://www.metroseoul.co.kr/article/20261118500280
 http://www.metroseoul.co.kr/article/20261118500464
 http://www.metroseoul.co.kr/article/20261120500185
@@ -570,6 +574,7 @@ https://news.ifm.kr/news/articleView.html?idxno=485523
 https://news.ifm.kr/news/articleView.html?idxno=485926
 https://news.jtbc.co.kr/article/NB12329020?influxDiv=NAVER
 https://news.jtbc.co.kr/article/NB12329021?influxDiv=NAVER
+https://news.jtbc.co.kr/article/NB12330555?influxDiv=NAVER
 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8719073&ref=A
 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726191&ref=A
 https://news.mtn.co.kr/article/2026111814225576412
@@ -1103,6 +1108,7 @@ https://www.etnews.com/20261125000310
 https://www.etnews.com/20261127000197
 https://www.etnews.com/20261128000037
 https://www.etnews.com/20261129000047
+https://www.etnews.com/20261130000017
 https://www.etnews.com/20261130000434
 https://www.etnews.com/20261130000500
 https://www.etoday.co.kr/news/view/2649624
@@ -2074,6 +2080,7 @@ https://www.pinpointnews.co.kr/news/articleView.html?idxno=509676
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509692
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509701
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509705
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=509778
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326666
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326717
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326845
@@ -2092,6 +2099,7 @@ https://www.polinews.co.kr/news/articleView.html?idxno=749335
 https://www.ppss.kr/news/articleView.html?idxno=322183
 https://www.ppss.kr/news/articleView.html?idxno=322329
 https://www.ppss.kr/news/articleView.html?idxno=322599
+https://www.ppss.kr/news/articleView.html?idxno=323405
 https://www.ppss.kr/news/articleView.html?idxno=323428
 https://www.ppss.kr/news/articleView.html?idxno=323669
 https://www.ppss.kr/news/articleView.html?idxno=323923
@@ -2336,6 +2344,7 @@ https://www.tjb.co.kr/news05/bodo/view/id/106436
 https://www.tjb.co.kr/news05/bodo/view/id/106462
 https://www.tjb.co.kr/news05/bodo/view/id/106484
 https://www.tjb.co.kr/news05/bodo/view/id/106489
+https://www.tjb.co.kr/news05/bodo/view/id/106714
 https://www.todayeconomic.com/news/article.html?no=33056
 https://www.tokenpost.kr/news/blockchain/440517
 https://www.tokenpost.kr/news/blockchain/441297
@@ -2392,6 +2401,7 @@ https://www.vegannews.co.kr/news/article.html?no=411731
 https://www.vegannews.co.kr/news/article.html?no=411832
 https://www.vegannews.co.kr/news/article.html?no=413531
 https://www.venturesquare.net/1132487/
+https://www.venturesquare.net/1132508/
 https://www.veritas-a.com/news/articleView.html?idxno=638332
 https://www.veritas-a.com/news/articleView.html?idxno=639396
 https://www.viva100.com/article/20261119500424

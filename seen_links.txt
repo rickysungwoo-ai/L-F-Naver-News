@@ -681,6 +681,7 @@ https://weekly.chosun.com/news/articleView.html?idxno=60005
 https://weekly.chosun.com/news/articleView.html?idxno=60042
 https://weekly.chosun.com/news/articleView.html?idxno=60044
 https://weekly.chosun.com/news/articleView.html?idxno=60069
+https://weekly.chosun.com/news/articleView.html?idxno=60189
 https://weekly.chosun.com/news/articleView.html?idxno=60223
 https://weekly.donga.com/3/all/11/6466915/1
 https://weekly.donga.com/3/all/11/6467041/1
@@ -1058,6 +1059,7 @@ https://www.econovill.com/news/articleView.html?idxno=758150
 https://www.econovill.com/news/articleView.html?idxno=758537
 https://www.econovill.com/news/articleView.html?idxno=758636
 https://www.edaily.co.kr/News/Read?newsId=01167686645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+https://www.edaily.co.kr/News/Read?newsId=01213606645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=01216886645648016&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=01216886645649328&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=01348086645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -1161,6 +1163,7 @@ https://www.etoday.co.kr/news/view/2653842
 https://www.etoday.co.kr/news/view/2654047
 https://www.etoday.co.kr/news/view/2654283
 https://www.etoday.co.kr/news/view/2654650
+https://www.etoday.co.kr/news/view/2654749
 https://www.etoday.co.kr/news/view/2654774
 https://www.etoday.co.kr/news/view/2654878
 https://www.etoday.co.kr/news/view/2654917
@@ -1669,6 +1672,7 @@ https://www.mediawatch.kr/news/article.html?no=261816
 https://www.mediawatch.kr/news/article.html?no=261848
 https://www.mediawatch.kr/news/article.html?no=261900
 https://www.mediawatch.kr/news/article.html?no=261938
+https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172236&ref=naverpc
 https://www.medicopharma.co.kr/news/articleView.html?idxno=70571
 https://www.medigatenews.com/news/495262455
 https://www.medipana.com/news/articleView.html?idxno=422874
@@ -2104,6 +2108,7 @@ https://www.pinpointnews.co.kr/news/articleView.html?idxno=509692
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509701
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509705
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=509778
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=509789
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326666
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326717
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326845
@@ -2424,6 +2429,7 @@ https://www.vegannews.co.kr/news/article.html?no=410598
 https://www.vegannews.co.kr/news/article.html?no=411731
 https://www.vegannews.co.kr/news/article.html?no=411832
 https://www.vegannews.co.kr/news/article.html?no=413531
+https://www.vegannews.co.kr/news/article.html?no=414229
 https://www.venturesquare.net/1132487/
 https://www.venturesquare.net/1132508/
 https://www.veritas-a.com/news/articleView.html?idxno=638332

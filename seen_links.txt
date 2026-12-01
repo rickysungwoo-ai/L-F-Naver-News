@@ -195,6 +195,7 @@ http://www.issuenbiz.com/news/articleView.html?idxno=81919
 http://www.issuenbiz.com/news/articleView.html?idxno=81955
 http://www.issuenbiz.com/news/articleView.html?idxno=82108
 http://www.issuenbiz.com/news/articleView.html?idxno=82167
+http://www.issuenbiz.com/news/articleView.html?idxno=82222
 http://www.jeonmin.co.kr/news/articleView.html?idxno=450845
 http://www.jndn.com/article.php?aid=1795425848443645003
 http://www.jndn.com/article.php?aid=1795428165443649095
@@ -252,6 +253,8 @@ http://www.kjdaily.com/article.php?aid=1796051039693990276
 http://www.kjdaily.com/article.php?aid=1796051209693993276
 http://www.kjdaily.com/article.php?aid=1796051226693884276
 http://www.kjdaily.com/article.php?aid=1796125461694110276
+http://www.kjdaily.com/article.php?aid=1796137518694114276
+http://www.kjdaily.com/article.php?aid=1796138111693997276
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.22004006769
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
@@ -309,6 +312,7 @@ http://www.newsprime.co.kr/news/article.html?no=756388
 http://www.newsprime.co.kr/news/article.html?no=756446
 http://www.newsprime.co.kr/news/article.html?no=757241
 http://www.newsprime.co.kr/news/article.html?no=757267
+http://www.newsprime.co.kr/news/article.html?no=757356
 http://www.newsroad.co.kr/news/articleView.html?idxno=68021
 http://www.newsroad.co.kr/news/articleView.html?idxno=68100
 http://www.newsroad.co.kr/news/articleView.html?idxno=68203
@@ -928,6 +932,7 @@ https://www.cbci.co.kr/news/articleView.html?idxno=632010
 https://www.cbci.co.kr/news/articleView.html?idxno=632020
 https://www.cbci.co.kr/news/articleView.html?idxno=632326
 https://www.cbci.co.kr/news/articleView.html?idxno=632365
+https://www.cbci.co.kr/news/articleView.html?idxno=632377
 https://www.ccdailynews.com/news/articleView.html?idxno=2453111
 https://www.ccdailynews.com/news/articleView.html?idxno=2454385
 https://www.ccdn.co.kr/news/articleView.html?idxno=1112689
@@ -953,6 +958,8 @@ https://www.chosun.com/economy/industry-company/2026/11/22/YM6R2PO7R5BM5OPX7GE4H
 https://www.chosun.com/economy/industry-company/2026/11/23/3HIIGBE23FFNXMZ6LENRDPRLEE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/industry-company/2026/11/26/ZWOBYBLLGBG43EI5MAHKWOCEXY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/industry-company/2026/11/30/Z35DBYGC6ZABZBFJBKLX5K2CZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+https://www.chosun.com/economy/industry-company/2026/12/02/2ALJUJ6ADBEMVNEBJZPIMOVMEM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+https://www.chosun.com/economy/money/2026/12/02/MIFAQ6YNIJBVVMBIEAWT5UIM54/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/stock-finance/2026/11/23/V5DLSBKXWRFCDNI522LM3JQFUM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/tech_it/2026/11/21/TVL4QU6EGJB7XHKRDIF2SE4BQQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/tech_it/2026/11/24/52NMDNLSTRHGFJPFYLBOJBYIAI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -963,9 +970,11 @@ https://www.chosun.com/economy/tech_it/2026/11/26/TZDYU4LEIVD5BPTFR3E2KNA5WQ/?ut
 https://www.chosun.com/economy/tech_it/2026/11/30/PX34KQYHUJHTTPRVDXL6N25GTA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/tech_it/2026/12/01/AX4GJGEUJRFK7J5FU2YD7DBIDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/tech_it/2026/12/01/IDGXEBVEHJHIDPGJ5YGZSEVUX4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+https://www.chosun.com/economy/tech_it/2026/12/02/ZDXWACC7IVDAFNY3X5WZFXC2ZI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/international/international_general/2026/11/30/UM4PFS2YGNB23DDA3XT3S6ABI4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/national/court_law/2026/11/24/75RUEFF4ZFCA3L57RL45MPU2AY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/national/court_law/2026/11/25/HTMX3UHFBVAZNKIAFQ66RUYZOE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+https://www.chosun.com/national/welfare-medical/2026/12/02/BG4FNDFZ55ALDHQXHMCJZIK4QE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/opinion/desk/2026/11/30/QAEHAZ64PJBEFOOX7DZDU2TLYM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/sports/basketball/2026/11/21/6NXGZT3WQVC6NA5LVOALLDFFLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.christiantoday.co.kr/news/378789
@@ -1493,6 +1502,7 @@ https://www.insight.co.kr/news/583774
 https://www.insightkorea.co.kr/news/articleView.html?idxno=259464
 https://www.insightkorea.co.kr/news/articleView.html?idxno=259949
 https://www.interfootball.co.kr/news/articleView.html?idxno=699417
+https://www.interfootball.co.kr/news/articleView.html?idxno=699708
 https://www.inthenews.co.kr/news/article.html?no=94787
 https://www.inthenews.co.kr/news/article.html?no=94817
 https://www.intn.co.kr/news/articleView.html?idxno=3000384
@@ -1666,6 +1676,7 @@ https://www.kmib.co.kr/article/20261129500411
 https://www.kmib.co.kr/article/20261129501112
 https://www.kmib.co.kr/article/20261129501516
 https://www.kmib.co.kr/article/20261130501514
+https://www.kmib.co.kr/article/20261201501993
 https://www.knnews.co.kr/news/articleView.php?idxno=1556157
 https://www.koreareport.co.kr/news/articleView.html?idxno=54876
 https://www.koreareport.co.kr/news/articleView.html?idxno=54920
@@ -2585,6 +2596,11 @@ https://www.vegannews.co.kr/news/article.html?no=411832
 https://www.vegannews.co.kr/news/article.html?no=413531
 https://www.vegannews.co.kr/news/article.html?no=414229
 https://www.vegannews.co.kr/news/article.html?no=414282
+https://www.vegannews.co.kr/news/article.html?no=414754
+https://www.vegannews.co.kr/news/article.html?no=414756
+https://www.vegannews.co.kr/news/article.html?no=414764
+https://www.vegannews.co.kr/news/article.html?no=414765
+https://www.vegannews.co.kr/news/article.html?no=414773
 https://www.venturesquare.net/1132487/
 https://www.venturesquare.net/1132508/
 https://www.venturesquare.net/1133175/

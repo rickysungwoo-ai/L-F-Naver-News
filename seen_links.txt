@@ -52,6 +52,7 @@ http://www.breaknews.com/1254965
 http://www.breaknews.com/1255007
 http://www.breaknews.com/1255814
 http://www.breaknews.com/1256417
+http://www.breaknews.com/1256632
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418079
 http://www.cctimes.kr/news/articleView.html?idxno=938223
 http://www.cctimes.kr/news/articleView.html?idxno=939183
@@ -3206,6 +3207,7 @@ https://www.ytn.co.kr/_ln/0104_202611240701516110
 https://www.ytn.co.kr/_ln/0104_202611240712374380
 https://www.ytn.co.kr/_ln/0104_202611281028306733
 https://www.ytn.co.kr/_ln/0115_202611201920170897
+https://www.ytn.co.kr/_ln/0115_202612040236252539
 https://www.ziksir.com/news/articleView.html?idxno=153938
 https://www.ziksir.com/news/articleView.html?idxno=153957
 https://www.ziksir.com/news/articleView.html?idxno=154129

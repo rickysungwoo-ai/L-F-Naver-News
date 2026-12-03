@@ -916,6 +916,7 @@ https://www.ajunews.com/view/20261202135059228
 https://www.ajunews.com/view/20261202135926266
 https://www.ajunews.com/view/20261203025730932
 https://www.ajunews.com/view/20261203171838917
+https://www.ajunews.com/view/20261204021437465
 https://www.apnews.kr/news/articleView.html?idxno=3053330
 https://www.apnews.kr/news/articleView.html?idxno=3053405
 https://www.apnews.kr/news/articleView.html?idxno=3053415
@@ -1490,6 +1491,7 @@ https://www.etoday.co.kr/news/view/2655982
 https://www.etoday.co.kr/news/view/2656057
 https://www.etoday.co.kr/news/view/2656113
 https://www.etoday.co.kr/news/view/2656417
+https://www.etoday.co.kr/news/view/2656512
 https://www.etoday.co.kr/news/view/2656681
 https://www.fetv.co.kr/news/articleView.html?idxno=314213
 https://www.fetv.co.kr/news/articleView.html?idxno=314365
@@ -2222,6 +2224,7 @@ https://www.mt.co.kr/industry/2026/12/03/2026120308595732744
 https://www.mt.co.kr/industry/2026/12/03/2026120309221610701
 https://www.mt.co.kr/industry/2026/12/03/2026120313153065465
 https://www.mt.co.kr/industry/2026/12/03/2026120316263379613
+https://www.mt.co.kr/industry/2026/12/04/2026120313463879776
 https://www.mt.co.kr/politics/2026/11/23/2026112217050465427
 https://www.mt.co.kr/politics/2026/11/27/2026112720055653083
 https://www.mt.co.kr/society/2026/11/25/2026112518074672423
@@ -2800,6 +2803,8 @@ https://www.seoul.co.kr/news/economy/industry/2026/11/22/20261122500086?wlog_tag
 https://www.seoul.co.kr/news/economy/industry/2026/11/23/20261123031001?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/industry/2026/11/24/20261124500186?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/industry/2026/11/25/20261125029004?wlog_tag3=naver
+https://www.seoul.co.kr/news/economy/industry/2026/12/04/20261204030001?wlog_tag3=naver
+https://www.seoul.co.kr/news/economy/industry/2026/12/04/20261204032006?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/securities/2026/11/20/20261120500305?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/securities/2026/11/24/20261124500166?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/securities/2026/11/26/20261126500027?wlog_tag3=naver
@@ -2819,6 +2824,7 @@ https://www.shinailbo.co.kr/news/articleView.html?idxno=5086339
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5087002
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5088621
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5088765
+https://www.shinailbo.co.kr/news/articleView.html?idxno=5088776
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5089000
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5090111
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5091068
@@ -2928,6 +2934,8 @@ https://www.the-today.com/news/articleView.html?idxno=94420
 https://www.the-today.com/news/articleView.html?idxno=94472
 https://www.the-today.com/news/articleView.html?idxno=94473
 https://www.the-today.com/news/articleView.html?idxno=94477
+https://www.the-today.com/news/articleView.html?idxno=94525
+https://www.the-today.com/news/articleView.html?idxno=94527
 https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611121229342080109120
 https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611160826575680107820
 https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611162009565920104275

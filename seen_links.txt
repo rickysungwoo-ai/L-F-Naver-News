@@ -607,6 +607,7 @@ https://biz.heraldcorp.com/article/10956824?ref=naver
 https://biz.heraldcorp.com/article/10957246?ref=naver
 https://biz.heraldcorp.com/article/10957642?ref=naver
 https://biz.heraldcorp.com/article/10958298?ref=naver
+https://biz.heraldcorp.com/article/10959782?ref=naver
 https://biz.newdaily.co.kr/site/data/html/2026/11/19/2026111950357.html
 https://biz.newdaily.co.kr/site/data/html/2026/11/20/2026112050225.html
 https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250028.html
@@ -730,6 +731,7 @@ https://kpenews.com/View.aspx?No=4334308
 https://kpenews.com/View.aspx?No=4337020
 https://kpenews.com/View.aspx?No=4337926
 https://kr.aving.net/news/articleView.html?idxno=1817187
+https://kr.aving.net/news/articleView.html?idxno=1817718
 https://kr.aving.net/news/articleView.html?idxno=1817724
 https://m.sports.naver.com/basketball/article/065/0000305251
 https://m.sports.naver.com/basketball/article/065/0000305332
@@ -1112,6 +1114,7 @@ https://www.businesspost.co.kr/BP?command=article_view&num=453541
 https://www.businesspost.co.kr/BP?command=article_view&num=453677
 https://www.businesspost.co.kr/BP?command=article_view&num=453678
 https://www.businesspost.co.kr/BP?command=article_view&num=453695
+https://www.businesspost.co.kr/BP?command=article_view&num=453776
 https://www.catchnews.kr/news/articleView.html?idxno=130781
 https://www.catchnews.kr/news/articleView.html?idxno=131058
 https://www.cbci.co.kr/news/articleView.html?idxno=628337
@@ -1441,6 +1444,7 @@ https://www.edaily.co.kr/News/Read?newsId=04155766645649000&mediaCodeNo=257&utm_
 https://www.edaily.co.kr/News/Read?newsId=04182006645647360&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=04211526645649000&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=04231206645649000&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+https://www.edaily.co.kr/News/Read?newsId=04293526645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=04319766645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=04326326645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=04346006645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -1564,6 +1568,7 @@ https://www.etoday.co.kr/news/view/2656754
 https://www.etoday.co.kr/news/view/2656964
 https://www.etoday.co.kr/news/view/2656990
 https://www.etoday.co.kr/news/view/2657058
+https://www.etoday.co.kr/news/view/2657179
 https://www.fetv.co.kr/news/articleView.html?idxno=314213
 https://www.fetv.co.kr/news/articleView.html?idxno=314365
 https://www.fetv.co.kr/news/articleView.html?idxno=314666
@@ -2288,6 +2293,7 @@ https://www.mk.co.kr/article/12224226
 https://www.mk.co.kr/article/12225660
 https://www.mk.co.kr/article/12226134
 https://www.mk.co.kr/article/12226203
+https://www.mk.co.kr/article/12226514
 https://www.moneystorm.kr/news/articleView.html?idxno=8605
 https://www.moneystorm.kr/news/articleView.html?idxno=8626
 https://www.moneystorm.kr/news/articleView.html?idxno=8649
@@ -2458,6 +2464,7 @@ https://www.newsclaim.co.kr/news/articleView.html?idxno=3084484
 https://www.newsclaim.co.kr/news/articleView.html?idxno=3084872
 https://www.newsclaim.co.kr/news/articleView.html?idxno=3085374
 https://www.newsclaim.co.kr/news/articleView.html?idxno=3085576
+https://www.newsclaim.co.kr/news/articleView.html?idxno=3085653
 https://www.newsfreezone.co.kr/news/articleView.html?idxno=717845
 https://www.newsfreezone.co.kr/news/articleView.html?idxno=720648
 https://www.newsfreezone.co.kr/news/articleView.html?idxno=721172
@@ -2520,6 +2527,7 @@ https://www.newsis.com/view/NISX20261202_0003892145
 https://www.newsis.com/view/NISX20261202_0003893025
 https://www.newsis.com/view/NISX20261202_0003893119
 https://www.newsis.com/view/NISX20261203_0003894519
+https://www.newsis.com/view/NISX20261204_0003895446
 https://www.newsis.com/view/NISX20261204_0003895663
 https://www.newsis.com/view/NISX20261204_0003896061
 https://www.newsis.com/view/NISX20261204_0003896069
@@ -2832,6 +2840,7 @@ https://www.pressian.com/pages/articles/2026112315562475365?utm_source=naver&utm
 https://www.pressian.com/pages/articles/2026112417093992673?utm_source=naver&utm_medium=search
 https://www.pressian.com/pages/articles/2026112515241002275?utm_source=naver&utm_medium=search
 https://www.pressian.com/pages/articles/2026120114020227542?utm_source=naver&utm_medium=search
+https://www.pressian.com/pages/articles/2026120410293926093?utm_source=naver&utm_medium=search
 https://www.pressman.kr/news/articleView.html?idxno=104647
 https://www.public25.com/news/articleView.html?idxno=58670
 https://www.public25.com/news/articleView.html?idxno=58998
@@ -2918,6 +2927,7 @@ https://www.segye.com/newsView/20261202520441?OutUrl=naver
 https://www.segye.com/newsView/20261203505091?OutUrl=naver
 https://www.segye.com/newsView/20261203515550?OutUrl=naver
 https://www.segye.com/newsView/20261203519968?OutUrl=naver
+https://www.segye.com/newsView/20261204512822?OutUrl=naver
 https://www.sentv.co.kr/article/view/sentv202611190091
 https://www.sentv.co.kr/article/view/sentv202611200123
 https://www.sentv.co.kr/article/view/sentv202611210002
@@ -3146,6 +3156,7 @@ https://www.thelec.kr/news/articleView.html?idxno=66125
 https://www.thelec.kr/news/articleView.html?idxno=66253
 https://www.thelec.kr/news/articleView.html?idxno=66318
 https://www.thelec.kr/news/articleView.html?idxno=66354
+https://www.thelec.kr/news/articleView.html?idxno=66414
 https://www.thepowernews.co.kr/view.php?ud=202611250959164539de3f0aa1be_7
 https://www.thepublic.kr/news/articleView.html?idxno=327789
 https://www.thepublic.kr/news/articleView.html?idxno=327792

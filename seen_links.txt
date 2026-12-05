@@ -31,6 +31,7 @@ http://www.4th.kr/news/articleView.html?idxno=2122806
 http://www.4th.kr/news/articleView.html?idxno=2122808
 http://www.4th.kr/news/articleView.html?idxno=2122818
 http://www.4th.kr/news/articleView.html?idxno=2123289
+http://www.4th.kr/news/articleView.html?idxno=2123504
 http://www.apparelnews.co.kr/news/news_view/?idx=229306
 http://www.beyondpost.co.kr/view.php?ud=2026111818575011824c878f8fa1_30
 http://www.beyondpost.co.kr/view.php?ud=202611191148158642205868f676_30
@@ -2118,6 +2119,8 @@ https://www.kbmaeil.com/article/20261124500184
 https://www.kbmaeil.com/article/20261126500720
 https://www.kbmaeil.com/article/20261201500723
 https://www.kbmaeil.com/article/20261202500696
+https://www.kbmaeil.com/article/20261205500195
+https://www.kbmaeil.com/article/20261205500208
 https://www.kbsm.net/news/view.php?idx=542995
 https://www.kbsm.net/news/view.php?idx=543180
 https://www.kbsm.net/news/view.php?idx=543370
@@ -3141,6 +3144,7 @@ https://www.spotvnews.co.kr/news/articleView.html?idxno=1023610
 https://www.starnewskorea.com/business-life/2026/11/22/2026112210570899348
 https://www.starnewskorea.com/sports/2026/12/04/2026120421102172633
 https://www.starnewskorea.com/sports/2026/12/05/2026120505443961067
+https://www.starnewskorea.com/sports/2026/12/05/2026120512454178639
 https://www.startuptoday.co.kr/news/articleView.html?idxno=819406
 https://www.startuptoday.co.kr/news/articleView.html?idxno=819565
 https://www.startuptoday.co.kr/news/articleView.html?idxno=819873

@@ -2707,6 +2707,7 @@ https://www.newstree.kr/article/view/ntr202611300011
 https://www.newstree.kr/article/view/ntr202612010014
 https://www.newsverse.kr/news/articleView.html?idxno=12021
 https://www.newsverse.kr/news/articleView.html?idxno=12025
+https://www.newsverse.kr/news/articleView.html?idxno=12152
 https://www.newsway.co.kr/news/view?ud=2026111915102374725
 https://www.newsway.co.kr/news/view?ud=2026111917422575629
 https://www.newsway.co.kr/news/view?ud=2026111917440279298
@@ -2924,6 +2925,7 @@ https://www.pointdaily.co.kr/news/articleView.html?idxno=327239
 https://www.pointdaily.co.kr/news/articleView.html?idxno=327361
 https://www.pointdaily.co.kr/news/articleView.html?idxno=328374
 https://www.pointdaily.co.kr/news/articleView.html?idxno=328469
+https://www.pointdaily.co.kr/news/articleView.html?idxno=328786
 https://www.pointe.co.kr/news/articleView.html?idxno=88556
 https://www.pointe.co.kr/news/articleView.html?idxno=88924
 https://www.polinews.co.kr/news/articleView.html?idxno=748794

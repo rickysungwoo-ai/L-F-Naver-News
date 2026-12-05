@@ -1240,6 +1240,7 @@ https://www.chosun.com/national/court_law/2026/11/24/75RUEFF4ZFCA3L57RL45MPU2AY/
 https://www.chosun.com/national/court_law/2026/11/25/HTMX3UHFBVAZNKIAFQ66RUYZOE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/national/welfare-medical/2026/12/02/BG4FNDFZ55ALDHQXHMCJZIK4QE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/opinion/desk/2026/11/30/QAEHAZ64PJBEFOOX7DZDU2TLYM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+https://www.chosun.com/sports/baseball/2026/12/05/CIYJBS45WJFDHIMMZAEPEO2ZPI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/sports/basketball/2026/11/21/6NXGZT3WQVC6NA5LVOALLDFFLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.christiantoday.co.kr/news/378789
 https://www.cnbizm.com/news/articleView.html?idxno=322285
@@ -1975,6 +1976,7 @@ https://www.jemin.com/news/articleView.html?idxno=848739
 https://www.jemin.com/news/articleView.html?idxno=848820
 https://www.jemin.com/news/articleView.html?idxno=849045
 https://www.jemin.com/news/articleView.html?idxno=849720
+https://www.jemin.com/news/articleView.html?idxno=850094
 https://www.jeonmae.co.kr/news/articleView.html?idxno=1314287
 https://www.jeonmae.co.kr/news/articleView.html?idxno=1315624
 https://www.jeonmae.co.kr/news/articleView.html?idxno=1318550
@@ -2085,6 +2087,8 @@ https://www.joongangenews.com/news/articleView.html?idxno=568798
 https://www.joongangenews.com/news/articleView.html?idxno=569049
 https://www.joongangenews.com/news/articleView.html?idxno=569077
 https://www.joongangenews.com/news/articleView.html?idxno=569102
+https://www.joongangenews.com/news/articleView.html?idxno=569106
+https://www.joongangenews.com/news/articleView.html?idxno=569108
 https://www.joongdo.co.kr/web/view.php?key=20261125010008709
 https://www.junggi.co.kr/news/articleView.html?idxno=38557
 https://www.junggi.co.kr/news/articleView.html?idxno=38607
@@ -2275,6 +2279,7 @@ https://www.m-i.kr/news/articleView.html?idxno=2027032
 https://www.m-i.kr/news/articleView.html?idxno=2027042
 https://www.m-i.kr/news/articleView.html?idxno=2027256
 https://www.m-i.kr/news/articleView.html?idxno=2027434
+https://www.m-i.kr/news/articleView.html?idxno=2027457
 https://www.m-joongang.com/news/articleView.html?idxno=403348
 https://www.mdtoday.co.kr/news/articleView.html?idxno=626805
 https://www.mdtoday.co.kr/news/articleView.html?idxno=626873
@@ -2312,6 +2317,7 @@ https://www.medipana.com/news/articleView.html?idxno=422874
 https://www.medipana.com/news/articleView.html?idxno=423223
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565355506730
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574906756828
+https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583914602862
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594794781010
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065608811723350
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065613849835634
@@ -2733,6 +2739,7 @@ https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003286933&CMPT_CD=P00
 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290864&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 https://www.pennmike.com/news/articleView.html?idxno=132578
 https://www.pennmike.com/news/articleView.html?idxno=132831
+https://www.pennmike.com/news/articleView.html?idxno=133579
 https://www.peoplewatch.co.kr/article/view/ppw202611190005
 https://www.peoplewatch.co.kr/article/view/ppw202611230019
 https://www.peoplewatch.co.kr/article/view/ppw202612030001
@@ -3285,6 +3292,7 @@ https://www.tokenpost.kr/news/blockchain/445273
 https://www.tokenpost.kr/news/blockchain/445734
 https://www.tokenpost.kr/news/blockchain/446965
 https://www.tokenpost.kr/news/blockchain/447669
+https://www.tokenpost.kr/news/blockchain/449743
 https://www.tokenpost.kr/news/insights/441887
 https://www.tokenpost.kr/news/insights/442354
 https://www.tokenpost.kr/news/insights/445157
@@ -3516,3 +3524,4 @@ https://zdnet.co.kr/view/?no=20261126234610
 https://zdnet.co.kr/view/?no=20261129001817
 https://zdnet.co.kr/view/?no=20261129100804
 https://zdnet.co.kr/view/?no=20261129143409
+https://zdnet.co.kr/view/?no=20261205120307

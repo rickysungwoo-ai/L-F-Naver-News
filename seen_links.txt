@@ -259,6 +259,7 @@ http://www.inews24.com/view/2033316
 http://www.inews24.com/view/2033393
 http://www.inews24.com/view/2033586
 http://www.inews24.com/view/2033982
+http://www.inews24.com/view/2034268
 http://www.issuenbiz.com/news/articleView.html?idxno=81852
 http://www.issuenbiz.com/news/articleView.html?idxno=81864
 http://www.issuenbiz.com/news/articleView.html?idxno=81906
@@ -1011,6 +1012,7 @@ https://www.apnews.kr/news/articleView.html?idxno=3053458
 https://www.apnews.kr/news/articleView.html?idxno=3053681
 https://www.apnews.kr/news/articleView.html?idxno=3053683
 https://www.apnews.kr/news/articleView.html?idxno=3053744
+https://www.apnews.kr/news/articleView.html?idxno=3053858
 https://www.asiaa.co.kr/news/articleView.html?idxno=271802
 https://www.asiatime.co.kr/article/20261119500302
 https://www.asiatime.co.kr/article/20261124500044
@@ -1989,6 +1991,8 @@ https://www.jemin.com/news/articleView.html?idxno=848820
 https://www.jemin.com/news/articleView.html?idxno=849045
 https://www.jemin.com/news/articleView.html?idxno=849720
 https://www.jemin.com/news/articleView.html?idxno=850094
+https://www.jemin.com/news/articleView.html?idxno=850129
+https://www.jemin.com/news/articleView.html?idxno=850131
 https://www.jeonmae.co.kr/news/articleView.html?idxno=1314287
 https://www.jeonmae.co.kr/news/articleView.html?idxno=1315624
 https://www.jeonmae.co.kr/news/articleView.html?idxno=1318550

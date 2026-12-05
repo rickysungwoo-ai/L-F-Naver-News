@@ -47,6 +47,7 @@ http://www.bizwnews.com/news/articleView.html?idxno=152754
 http://www.bizwnews.com/news/articleView.html?idxno=152832
 http://www.bizwnews.com/news/articleView.html?idxno=153459
 http://www.bizwnews.com/news/articleView.html?idxno=153489
+http://www.bizwnews.com/news/articleView.html?idxno=153735
 http://www.bokuennews.com/news/article.html?no=287617
 http://www.breaknews.com/1252263
 http://www.breaknews.com/1252860
@@ -647,6 +648,7 @@ https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050265.html
 https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250174.html
 https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350202.html
 https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450310.html
+https://biz.newdaily.co.kr/site/data/html/2026/12/05/2026120550053.html
 https://biz.sbs.co.kr/article_hub/20000347370?division=NAVER
 https://biz.sbs.co.kr/article_hub/20000347455?division=NAVER
 https://biz.sbs.co.kr/article_hub/20000347532?division=NAVER
@@ -1971,6 +1973,7 @@ https://www.jbnews.com/news/articleView.html?idxno=1516725
 https://www.jbnews.com/news/articleView.html?idxno=1516832
 https://www.jbnews.com/news/articleView.html?idxno=1516850
 https://www.jbnews.com/news/articleView.html?idxno=1517036
+https://www.jbnews.com/news/articleView.html?idxno=1517664
 https://www.jemin.com/news/articleView.html?idxno=848605
 https://www.jemin.com/news/articleView.html?idxno=848739
 https://www.jemin.com/news/articleView.html?idxno=848820
@@ -3228,6 +3231,7 @@ https://www.thebigdata.co.kr/view.php?ud=202612040751228919d0a8833aad_23
 https://www.thebigdata.co.kr/view.php?ud=202612041214111733d0a8833aad_23
 https://www.thebigdata.co.kr/view.php?ud=202612041753496315d0a8833aad_23
 https://www.thebigdata.co.kr/view.php?ud=202612041757458472d0a8833aad_23
+https://www.thebigdata.co.kr/view.php?ud=202612051354187824570d99e4c8_23
 https://www.thebilliards.kr/news/articleView.html?idxno=32689
 https://www.thedailypost.kr/news/articleView.html?idxno=117487
 https://www.thedailypost.kr/news/articleView.html?idxno=117539

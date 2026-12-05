@@ -344,6 +344,7 @@ http://www.kjdaily.com/article.php?aid=1796355893694497276
 http://www.kjdaily.com/article.php?aid=1796385029694517276
 http://www.kjdaily.com/article.php?aid=1796396774694520276
 http://www.kjdaily.com/article.php?aid=1796440321694531276
+http://www.kjdaily.com/article.php?aid=1796483014694507276
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.22004006769
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
@@ -3554,3 +3555,4 @@ https://zdnet.co.kr/view/?no=20261129001817
 https://zdnet.co.kr/view/?no=20261129100804
 https://zdnet.co.kr/view/?no=20261129143409
 https://zdnet.co.kr/view/?no=20261205120307
+https://zdnet.co.kr/view/?no=20261205232938

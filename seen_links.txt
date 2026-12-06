@@ -809,6 +809,7 @@ https://magazine.hankyung.com/job-joy/article/202612062233d
 https://magazine.hankyung.com/job-joy/article/202612062297d
 https://magazine.hankyung.com/job-joy/article/202612062344d
 https://magazine.hankyung.com/job-joy/article/202612062457d
+https://magazine.hankyung.com/job-joy/article/202612062544d
 https://mhnse.com/news/articleView.html?idxno=1705891
 https://monthly.chosun.com/news/articleView.html?idxno=72125
 https://news-s.kr/view.html?id=L2612042126030658
@@ -964,6 +965,7 @@ https://view.asiae.co.kr/article/2026113014452062865
 https://view.asiae.co.kr/article/2026120113470928381
 https://view.asiae.co.kr/article/2026120308143178464
 https://view.asiae.co.kr/article/2026120309512940305
+https://view.asiae.co.kr/article/2026120315575287032
 https://view.asiae.co.kr/article/2026120418563652863
 https://view.asiae.co.kr/article/2026120615235916397
 https://vop.co.kr/A00001697680.html
@@ -1466,6 +1468,7 @@ https://www.dt.co.kr/article/12098602?ref=naver
 https://www.dt.co.kr/article/12098844?ref=naver
 https://www.dt.co.kr/article/12099044?ref=naver
 https://www.dt.co.kr/article/12099070?ref=naver
+https://www.dt.co.kr/article/12099164?ref=naver
 https://www.dynews.co.kr/news/articleView.html?idxno=875831
 https://www.dynews.co.kr/news/articleView.html?idxno=876902
 https://www.dynews.co.kr/news/articleView.html?idxno=877218
@@ -1770,6 +1773,7 @@ https://www.fnnews.com/news/202612050059405938
 https://www.fnnews.com/news/202612050849316547
 https://www.fnnews.com/news/202612061809498615
 https://www.fnnews.com/news/202612061814043471
+https://www.fnnews.com/news/202612061828470971
 https://www.fntimes.com/html/view.php?ud=202611261038487746179ad43907_18
 https://www.fntimes.com/html/view.php?ud=20261127070952582141825007d_18
 https://www.fntimes.com/html/view.php?ud=202611271611323227fa6b69a559_18
@@ -1833,6 +1837,7 @@ https://www.g-enews.com/view.php?ud=20261204143600220227fa31d75c_1
 https://www.g-enews.com/view.php?ud=202612041455394284153ddfb15a_1
 https://www.g-enews.com/view.php?ud=2026120517160546850c8c1c064d_1
 https://www.g-enews.com/view.php?ud=202612060705507392bd56fbc3c_1
+https://www.g-enews.com/view.php?ud=202612061843267683fbbec65dfb_1
 https://www.gametoc.co.kr/news/articleView.html?idxno=113308
 https://www.gamevu.co.kr/news/articleView.html?idxno=62463
 https://www.gasnews.com/news/articleView.html?idxno=127905
@@ -2337,6 +2342,7 @@ https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092947
 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092963
 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093115
 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287
+https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093314
 https://www.kyosu.net/news/articleView.html?idxno=212715
 https://www.laborplus.co.kr/news/articleView.html?idxno=41877
 https://www.laborplus.co.kr/news/articleView.html?idxno=41935
@@ -2532,6 +2538,7 @@ https://www.mt.co.kr/industry/2026/12/03/2026120313153065465
 https://www.mt.co.kr/industry/2026/12/03/2026120316263379613
 https://www.mt.co.kr/industry/2026/12/04/2026120313463879776
 https://www.mt.co.kr/industry/2026/12/06/2026120614421677701
+https://www.mt.co.kr/industry/2026/12/06/2026120618362352341
 https://www.mt.co.kr/politics/2026/11/23/2026112217050465427
 https://www.mt.co.kr/politics/2026/11/27/2026112720055653083
 https://www.mt.co.kr/society/2026/11/25/2026112518074672423
@@ -2648,6 +2655,7 @@ https://www.news2day.co.kr/article/20261202500231
 https://www.news2day.co.kr/article/20261203500007
 https://www.news2day.co.kr/article/20261204500323
 https://www.news2day.co.kr/article/20261205500005
+https://www.news2day.co.kr/article/20261206500061
 https://www.newscj.com/news/articleView.html?idxno=3450654
 https://www.newscj.com/news/articleView.html?idxno=3450904
 https://www.newscj.com/news/articleView.html?idxno=3450974
@@ -3656,6 +3664,7 @@ https://www.yna.co.kr/view/AKR20261205026100011?input=1195m
 https://www.yna.co.kr/view/AKR20261205040900007?input=1195m
 https://www.yna.co.kr/view/AKR20261205043200003?input=1195m
 https://www.yna.co.kr/view/AKR20261206032800003?input=1195m
+https://www.yna.co.kr/view/AKR20261206039051007?input=1195m
 https://www.yonhapmidas.com/news/articleView.html?idxno=10756
 https://www.youngnong.co.kr/news/articleView.html?idxno=71977
 https://www.youthdaily.co.kr/news/article.html?no=230002

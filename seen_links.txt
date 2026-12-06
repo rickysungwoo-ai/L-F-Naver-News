@@ -805,6 +805,8 @@ https://magazine.hankyung.com/business/article/202611263462b
 https://magazine.hankyung.com/business/article/202611285728b
 https://magazine.hankyung.com/business/article/202612051077b
 https://magazine.hankyung.com/job-joy/article/202611263429d
+https://magazine.hankyung.com/job-joy/article/202612062233d
+https://magazine.hankyung.com/job-joy/article/202612062297d
 https://mhnse.com/news/articleView.html?idxno=1705891
 https://monthly.chosun.com/news/articleView.html?idxno=72125
 https://news-s.kr/view.html?id=L2612042126030658
@@ -1060,6 +1062,7 @@ https://www.asiatoday.co.kr/kn/view.php?key=20261203010001095
 https://www.asiatoday.co.kr/kn/view.php?key=20261203010001106
 https://www.asiatoday.co.kr/kn/view.php?key=20261204010001894
 https://www.asiatoday.co.kr/kn/view.php?key=20261206010002027
+https://www.asiatoday.co.kr/kn/view.php?key=20261206010002234
 https://www.autodaily.co.kr/news/articleView.html?idxno=602261
 https://www.autodaily.co.kr/news/articleView.html?idxno=602262
 https://www.autodaily.co.kr/news/articleView.html?idxno=602281
@@ -1897,6 +1900,7 @@ https://www.gukjenews.com/news/articleView.html?idxno=3773294
 https://www.hani.co.kr/arti/economy/economy_general/1290682.html
 https://www.hani.co.kr/arti/opinion/editorial/1289814.html
 https://www.hani.co.kr/arti/sports/baseball/1288491.html
+https://www.hani.co.kr/arti/sports/sports_general/1290736.html
 https://www.hankookilbo.com/news/article/A2026112009220003675?did=NA
 https://www.hankookilbo.com/news/article/A2026112213410000698?did=NA
 https://www.hankookilbo.com/news/article/A2026112717550000391?did=NA
@@ -1938,6 +1942,7 @@ https://www.hankyung.com/article/2026120360526
 https://www.hankyung.com/article/2026120374496
 https://www.hankyung.com/article/2026120400456
 https://www.hankyung.com/article/2026120497796
+https://www.hankyung.com/article/2026120623241
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80045
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80054
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80085
@@ -2301,6 +2306,8 @@ https://www.kukinews.com/article/view/kuk202612010230
 https://www.kukinews.com/article/view/kuk202612040113
 https://www.kukinews.com/article/view/kuk202612040184
 https://www.kukinews.com/article/view/kuk202612040188
+https://www.kukinews.com/article/view/kuk202612060029
+https://www.kwnews.co.kr/article/20261206501170
 https://www.kyeonggi.com/article/20261119580658
 https://www.kyeonggi.com/article/20261121580022
 https://www.kyeonggi.com/article/20261123580365
@@ -2467,6 +2474,9 @@ https://www.mk.co.kr/article/12226134
 https://www.mk.co.kr/article/12226203
 https://www.mk.co.kr/article/12226514
 https://www.mk.co.kr/article/12227068
+https://www.mk.co.kr/article/12227185
+https://www.mk.co.kr/article/12227188
+https://www.mk.co.kr/article/12227195
 https://www.moneystorm.kr/news/articleView.html?idxno=8605
 https://www.moneystorm.kr/news/articleView.html?idxno=8626
 https://www.moneystorm.kr/news/articleView.html?idxno=8649
@@ -2555,6 +2565,7 @@ https://www.mydaily.co.kr/page/view/2026120213465700885
 https://www.naeil.com/news/read/609337?ref=naver
 https://www.naeil.com/news/read/609722?ref=naver
 https://www.naeil.com/news/read/611218?ref=naver
+https://www.naeil.com/news/read/611318?ref=naver
 https://www.namdonews.com/news/articleView.html?idxno=930762
 https://www.namdonews.com/news/articleView.html?idxno=931184
 https://www.natv.go.kr/natv/news/newsView.do?newsId=514631
@@ -3207,6 +3218,7 @@ https://www.sidae.com/article/2026113016023179553
 https://www.sidae.com/article/2026120214482733437
 https://www.sidae.com/article/2026120311520962339
 https://www.sidae.com/article/2026120510120962397
+https://www.sidae.com/article/2026120617031273443
 https://www.sisajournal-e.com/news/articleView.html?idxno=425202
 https://www.sisajournal-e.com/news/articleView.html?idxno=425219
 https://www.sisajournal-e.com/news/articleView.html?idxno=425226
@@ -3363,6 +3375,7 @@ https://www.thebigdata.co.kr/view.php?ud=202612041753145164d0a8833aad_23
 https://www.thebigdata.co.kr/view.php?ud=202612041753496315d0a8833aad_23
 https://www.thebigdata.co.kr/view.php?ud=202612041757458472d0a8833aad_23
 https://www.thebigdata.co.kr/view.php?ud=202612051354187824570d99e4c8_23
+https://www.thebigdata.co.kr/view.php?ud=20261206161020822570d99e4c8_23
 https://www.thebilliards.kr/news/articleView.html?idxno=32689
 https://www.thedailypost.kr/news/articleView.html?idxno=117487
 https://www.thedailypost.kr/news/articleView.html?idxno=117539

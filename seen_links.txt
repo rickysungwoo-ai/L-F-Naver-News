@@ -42,6 +42,7 @@ http://www.beyondpost.co.kr/view.php?ud=2026112216383615554c878f8fa1_30
 http://www.beyondpost.co.kr/view.php?ud=2026120121365247184c878f8fa1_30
 http://www.beyondpost.co.kr/view.php?ud=202612021053263079205868f676_30
 http://www.beyondpost.co.kr/view.php?ud=2026120422094366524c878f8fa1_30
+http://www.beyondpost.co.kr/view.php?ud=2026120615352710384c878f8fa1_30
 http://www.biztribune.co.kr/news/articleView.html?idxno=362761
 http://www.biztribune.co.kr/news/articleView.html?idxno=362958
 http://www.biztribune.co.kr/news/articleView.html?idxno=362968
@@ -711,6 +712,8 @@ https://biz.sbs.co.kr/article_hub/20000350486?division=NAVER
 https://biz.sbs.co.kr/article_hub/20000350720?division=NAVER
 https://biz.sbs.co.kr/article_hub/20000350775?division=NAVER
 https://biz.sbs.co.kr/article_hub/20000350975?division=NAVER
+https://biz.sbs.co.kr/article_hub/20000351070?division=NAVER
+https://biz.sbs.co.kr/article_hub/20000351073?division=NAVER
 https://bizhankook.com/articles/140202.html
 https://byline.network/?p=9004111222628743
 https://daily.hankooki.com/news/articleView.html?idxno=1426642
@@ -1446,6 +1449,7 @@ https://www.donga.com/news/Economy/article/all/20261202/135130372/1
 https://www.donga.com/news/Economy/article/all/20261202/135133509/1
 https://www.donga.com/news/Economy/article/all/20261203/135139984/2
 https://www.donga.com/news/Economy/article/all/20261203/135140053/2
+https://www.donga.com/news/Economy/article/all/20261207/135152135/2
 https://www.donga.com/news/Health/article/all/20261123/135077228/1
 https://www.donga.com/news/People/article/all/20261202/135125955/2
 https://www.donga.com/news/Politics/article/all/20261129/135109087/1
@@ -1454,6 +1458,7 @@ https://www.donga.com/news/Society/article/all/20261119/135053259/1
 https://www.donga.com/news/Society/article/all/20261119/135056979/2
 https://www.donga.com/news/Society/article/all/20261123/135074509/1
 https://www.donga.com/news/Society/article/all/20261124/135077329/2
+https://www.donga.com/news/Society/article/all/20261206/135151291/2
 https://www.dongponews.net/news/articleView.html?idxno=61823
 https://www.dongponews.net/news/articleView.html?idxno=61852
 https://www.dongponews.net/news/articleView.html?idxno=62039
@@ -3058,6 +3063,10 @@ https://www.pinpointnews.co.kr/news/articleView.html?idxno=511163
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=511209
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=511238
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=511245
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=511425
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=511426
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=511427
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=511428
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326666
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326717
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326845
@@ -3257,6 +3266,7 @@ https://www.sidae.com/article/2026112711065557559
 https://www.sidae.com/article/2026112715005526910
 https://www.sidae.com/article/2026113013180215700
 https://www.sidae.com/article/2026113016023179553
+https://www.sidae.com/article/2026120111100638285
 https://www.sidae.com/article/2026120214482733437
 https://www.sidae.com/article/2026120311520962339
 https://www.sidae.com/article/2026120510120962397

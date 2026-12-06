@@ -1053,6 +1053,7 @@ https://www.apnews.kr/news/articleView.html?idxno=3053683
 https://www.apnews.kr/news/articleView.html?idxno=3053744
 https://www.apnews.kr/news/articleView.html?idxno=3053858
 https://www.apnews.kr/news/articleView.html?idxno=3053864
+https://www.apnews.kr/news/articleView.html?idxno=3053871
 https://www.asiaa.co.kr/news/articleView.html?idxno=271802
 https://www.asiatime.co.kr/article/20261119500302
 https://www.asiatime.co.kr/article/20261124500044
@@ -3188,6 +3189,7 @@ https://www.segye.com/newsView/20261203519968?OutUrl=naver
 https://www.segye.com/newsView/20261204512297?OutUrl=naver
 https://www.segye.com/newsView/20261204512822?OutUrl=naver
 https://www.segye.com/newsView/20261206509610?OutUrl=naver
+https://www.segye.com/newsView/20261206509801?OutUrl=naver
 https://www.sentv.co.kr/article/view/sentv202611190091
 https://www.sentv.co.kr/article/view/sentv202611200123
 https://www.sentv.co.kr/article/view/sentv202611210002

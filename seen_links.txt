@@ -2,6 +2,7 @@ http://coinreaders.com/273019
 http://coinreaders.com/273735
 http://coinreaders.com/276198
 http://coinreaders.com/276357
+http://coinreaders.com/276404
 http://digitalchosun.dizzo.com/site/data/html_dir/2026/11/18/2026111880209.html
 http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/02/2026120280047.html
 http://kor.theasian.asia/archives/422876
@@ -226,6 +227,7 @@ http://www.hansbiz.co.kr/news/articleView.html?idxno=889876
 http://www.hansbiz.co.kr/news/articleView.html?idxno=889887
 http://www.hansbiz.co.kr/news/articleView.html?idxno=890733
 http://www.hansbiz.co.kr/news/articleView.html?idxno=890766
+http://www.hansbiz.co.kr/news/articleView.html?idxno=890885
 http://www.ifs.or.kr/bbs/board.php?bo_table=research&wr_id=11407
 http://www.ikld.kr/news/articleView.html?idxno=344593
 http://www.ikpnews.net/news/articleView.html?idxno=72094
@@ -2246,6 +2248,7 @@ https://www.khan.co.kr/article/202611242128005
 https://www.khan.co.kr/article/202611262121005
 https://www.khan.co.kr/article/202612042305001
 https://www.khan.co.kr/article/202612061406001
+https://www.khan.co.kr/article/202612062029015
 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3041646
 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043184
 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043199

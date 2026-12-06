@@ -354,6 +354,7 @@ http://www.kjdaily.com/article.php?aid=1796396774694520276
 http://www.kjdaily.com/article.php?aid=1796440321694531276
 http://www.kjdaily.com/article.php?aid=1796483014694507276
 http://www.kjdaily.com/article.php?aid=1796518031694490276
+http://www.kjdaily.com/article.php?aid=1796569727694541276
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.22004006769
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
@@ -1842,6 +1843,7 @@ https://www.g-enews.com/view.php?ud=202612041307093864923c501012_1
 https://www.g-enews.com/view.php?ud=202612041317308350cd0bfacc1c_1
 https://www.g-enews.com/view.php?ud=20261204143600220227fa31d75c_1
 https://www.g-enews.com/view.php?ud=202612041455394284153ddfb15a_1
+https://www.g-enews.com/view.php?ud=202612041543377138906806b77b_1
 https://www.g-enews.com/view.php?ud=2026120517160546850c8c1c064d_1
 https://www.g-enews.com/view.php?ud=202612060705507392bd56fbc3c_1
 https://www.g-enews.com/view.php?ud=202612061843267683fbbec65dfb_1
@@ -2756,6 +2758,7 @@ https://www.newsis.com/view/NISX20261130_0003889113
 https://www.newsis.com/view/NISX20261130_0003889400
 https://www.newsis.com/view/NISX20261201_0003890500
 https://www.newsis.com/view/NISX20261201_0003890878
+https://www.newsis.com/view/NISX20261201_0003891075
 https://www.newsis.com/view/NISX20261202_0003892145
 https://www.newsis.com/view/NISX20261202_0003893025
 https://www.newsis.com/view/NISX20261202_0003893119
@@ -3554,6 +3557,7 @@ https://www.vegannews.co.kr/news/article.html?no=415370
 https://www.vegannews.co.kr/news/article.html?no=415470
 https://www.vegannews.co.kr/news/article.html?no=415845
 https://www.vegannews.co.kr/news/article.html?no=416008
+https://www.vegannews.co.kr/news/article.html?no=417626
 https://www.venturesquare.net/1132487/
 https://www.venturesquare.net/1132508/
 https://www.venturesquare.net/1133175/

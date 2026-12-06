@@ -1691,6 +1691,7 @@ https://www.etoday.co.kr/news/view/2655810
 https://www.etoday.co.kr/news/view/2655982
 https://www.etoday.co.kr/news/view/2656057
 https://www.etoday.co.kr/news/view/2656113
+https://www.etoday.co.kr/news/view/2656400
 https://www.etoday.co.kr/news/view/2656417
 https://www.etoday.co.kr/news/view/2656512
 https://www.etoday.co.kr/news/view/2656681
@@ -2173,6 +2174,7 @@ https://www.joongang.co.kr/article/25484491
 https://www.joongang.co.kr/article/25484853
 https://www.joongang.co.kr/article/25484860
 https://www.joongang.co.kr/article/25484890
+https://www.joongang.co.kr/article/25485128
 https://www.joongangenews.com/news/articleView.html?idxno=565140
 https://www.joongangenews.com/news/articleView.html?idxno=565516
 https://www.joongangenews.com/news/articleView.html?idxno=565595
@@ -2267,6 +2269,7 @@ https://www.kmaeil.com/news/articleView.html?idxno=659829
 https://www.kmaeil.com/news/articleView.html?idxno=660145
 https://www.kmecnews.co.kr/news/articleView.html?idxno=52849
 https://www.kmecnews.co.kr/news/articleView.html?idxno=52868
+https://www.kmecnews.co.kr/news/articleView.html?idxno=53107
 https://www.kmib.co.kr/article/20261115501527
 https://www.kmib.co.kr/article/20261118502354
 https://www.kmib.co.kr/article/20261119502274
@@ -3638,6 +3641,7 @@ https://www.wikitree.co.kr/articles/1179452
 https://www.wikitree.co.kr/articles/1180130
 https://www.wikitree.co.kr/articles/1180464
 https://www.wikitree.co.kr/articles/1180792
+https://www.wikitree.co.kr/articles/1180878
 https://www.wolyo.co.kr/news/articleView.html?idxno=320889
 https://www.wolyo.co.kr/news/articleView.html?idxno=321198
 https://www.wolyo.co.kr/news/articleView.html?idxno=321356

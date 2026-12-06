@@ -2000,6 +2000,7 @@ https://www.idaegu.co.kr/news/articleView.html?idxno=566145
 https://www.idaegu.co.kr/news/articleView.html?idxno=566223
 https://www.idaegu.co.kr/news/articleView.html?idxno=567059
 https://www.idaegu.co.kr/news/articleView.html?idxno=567293
+https://www.idaegu.co.kr/news/articleView.html?idxno=567510
 https://www.idaegu.com/news/articleView.html?idxno=667238
 https://www.idaegu.com/news/articleView.html?idxno=667246
 https://www.idaegu.com/news/articleView.html?idxno=667432
@@ -2504,6 +2505,7 @@ https://www.mk.co.kr/article/12227195
 https://www.mk.co.kr/article/12227254
 https://www.mk.co.kr/article/12227256
 https://www.mk.co.kr/article/12227275
+https://www.mk.co.kr/article/12227337
 https://www.moneystorm.kr/news/articleView.html?idxno=8605
 https://www.moneystorm.kr/news/articleView.html?idxno=8626
 https://www.moneystorm.kr/news/articleView.html?idxno=8649
@@ -3144,6 +3146,7 @@ https://www.sedaily.com/article/20122873?ref=naver
 https://www.sedaily.com/article/20123009?ref=naver
 https://www.sedaily.com/article/20123019?ref=naver
 https://www.sedaily.com/article/20123086?ref=naver
+https://www.sedaily.com/article/20123177?ref=naver
 https://www.sedaily.com/article/20123187?ref=naver
 https://www.sedaily.com/article/20123319?ref=naver
 https://www.segye.com/newsView/20261118516643?OutUrl=naver
@@ -3293,6 +3296,7 @@ https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553721168
 https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553747924
 https://www.sportschosun.com/basketball/2026-11-20/202611200100131520012451
 https://www.sportschosun.com/sports-news/2026-11-23/202611230100144670013456
+https://www.sportschosun.com/sports-news/2026-12-06/202612060100039400002815
 https://www.sportsseoul.com/news/read/1649761?ref=naver
 https://www.sportsseoul.com/news/read/1650968?ref=naver
 https://www.sportsseoul.com/news/read/1651398?ref=naver

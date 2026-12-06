@@ -347,6 +347,7 @@ http://www.kjdaily.com/article.php?aid=1796385029694517276
 http://www.kjdaily.com/article.php?aid=1796396774694520276
 http://www.kjdaily.com/article.php?aid=1796440321694531276
 http://www.kjdaily.com/article.php?aid=1796483014694507276
+http://www.kjdaily.com/article.php?aid=1796518031694490276
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.22004006769
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
@@ -1042,6 +1043,7 @@ https://www.asiatoday.co.kr/kn/view.php?key=20261125010009558
 https://www.asiatoday.co.kr/kn/view.php?key=20261203010001095
 https://www.asiatoday.co.kr/kn/view.php?key=20261203010001106
 https://www.asiatoday.co.kr/kn/view.php?key=20261204010001894
+https://www.asiatoday.co.kr/kn/view.php?key=20261206010002027
 https://www.autodaily.co.kr/news/articleView.html?idxno=602261
 https://www.autodaily.co.kr/news/articleView.html?idxno=602262
 https://www.autodaily.co.kr/news/articleView.html?idxno=602281
@@ -1434,6 +1436,7 @@ https://www.dt.co.kr/article/12098065?ref=naver
 https://www.dt.co.kr/article/12098103?ref=naver
 https://www.dt.co.kr/article/12098602?ref=naver
 https://www.dt.co.kr/article/12098844?ref=naver
+https://www.dt.co.kr/article/12099044?ref=naver
 https://www.dynews.co.kr/news/articleView.html?idxno=875831
 https://www.dynews.co.kr/news/articleView.html?idxno=876902
 https://www.e-science.co.kr/news/articleView.html?idxno=140580
@@ -1530,6 +1533,7 @@ https://www.ekn.kr/web/view.php?key=20261123020563586
 https://www.ekn.kr/web/view.php?key=20261124026563721
 https://www.ekn.kr/web/view.php?key=20261128029466011
 https://www.ekn.kr/web/view.php?key=20261130025026595
+https://www.ekn.kr/web/view.php?key=20261206027379306
 https://www.ekoreanews.co.kr/news/articleView.html?idxno=89446
 https://www.electimes.com/news/articleView.html?idxno=375355
 https://www.electimes.com/news/articleView.html?idxno=375356
@@ -2179,6 +2183,7 @@ https://www.khan.co.kr/article/202611242128005
 https://www.khan.co.kr/article/202611262121005
 https://www.khan.co.kr/article/202612042305001
 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3041646
+https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043184
 https://www.kizmom.com/news/articleView.html?idxno=114431
 https://www.kmaeil.com/news/articleView.html?idxno=659829
 https://www.kmaeil.com/news/articleView.html?idxno=660145
@@ -2514,6 +2519,7 @@ https://www.news1.kr/finance/general-stock/6360379
 https://www.news1.kr/finance/general-stock/6360527
 https://www.news1.kr/finance/general-stock/6360759
 https://www.news1.kr/finance/general-stock/6368713
+https://www.news1.kr/finance/general-stock/6377387
 https://www.news1.kr/finance/market-exr/6362675
 https://www.news1.kr/finance/market-exr/6362782
 https://www.news1.kr/finance/market-exr/6364090
@@ -2672,6 +2678,7 @@ https://www.newsis.com/view/NISX20261204_0003896222
 https://www.newsis.com/view/NISX20261204_0003896267
 https://www.newsis.com/view/NISX20261204_0003896289
 https://www.newsis.com/view/NISX20261205_0003897036
+https://www.newsis.com/view/NISX20261206_0003897307
 https://www.newspenguin.com/news/articleView.html?idxno=22505
 https://www.newspim.com/news/view/20261118000541
 https://www.newspim.com/news/view/20261118001124
@@ -3042,6 +3049,7 @@ https://www.sedaily.com/article/20122873?ref=naver
 https://www.sedaily.com/article/20123009?ref=naver
 https://www.sedaily.com/article/20123019?ref=naver
 https://www.sedaily.com/article/20123086?ref=naver
+https://www.sedaily.com/article/20123187?ref=naver
 https://www.segye.com/newsView/20261118516643?OutUrl=naver
 https://www.segye.com/newsView/20261118516754?OutUrl=naver
 https://www.segye.com/newsView/20261118521045?OutUrl=naver
@@ -3092,6 +3100,7 @@ https://www.sentv.co.kr/article/view/sentv202612030276
 https://www.sentv.co.kr/article/view/sentv202612040121
 https://www.sentv.co.kr/article/view/sentv202612050007
 https://www.sentv.co.kr/article/view/sentv202612060003
+https://www.sentv.co.kr/article/view/sentv202612060006
 https://www.seoul.co.kr/news/economy/2026/11/26/20261126001005?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/industry/2026/11/20/20261120032006?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/industry/2026/11/22/20261122500086?wlog_tag3=naver

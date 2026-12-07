@@ -306,6 +306,7 @@ http://www.issuenbiz.com/news/articleView.html?idxno=82108
 http://www.issuenbiz.com/news/articleView.html?idxno=82167
 http://www.issuenbiz.com/news/articleView.html?idxno=82222
 http://www.issuenbiz.com/news/articleView.html?idxno=82312
+http://www.issuenbiz.com/news/articleView.html?idxno=82403
 http://www.jeonmin.co.kr/news/articleView.html?idxno=450845
 http://www.jndn.com/article.php?aid=1795425848443645003
 http://www.jndn.com/article.php?aid=1795428165443649095
@@ -843,6 +844,7 @@ https://ilyo.co.kr/?ac=article_view&entry_id=513845
 https://ilyo.co.kr/?ac=article_view&entry_id=513946
 https://imnews.imbc.com/news/2026/econo/article/6871529_36932.html
 https://imnews.imbc.com/news/2026/world/article/6871100_36925.html
+https://imnews.imbc.com/replay/2026/nw2500/article/6871643_36989.html
 https://imnews.imbc.com/replay/2026/nwdesk/article/6867506_37004.html
 https://imnews.imbc.com/replay/2026/nwdesk/article/6869186_37004.html
 https://imnews.imbc.com/replay/2026/nwtoday/article/6867115_37012.html
@@ -1730,6 +1732,7 @@ https://www.ekn.kr/web/view.php?key=20261128029466011
 https://www.ekn.kr/web/view.php?key=20261130025026595
 https://www.ekn.kr/web/view.php?key=20261206027379306
 https://www.ekn.kr/web/view.php?key=20261207026219543
+https://www.ekn.kr/web/view.php?key=20261208020169965
 https://www.ekoreanews.co.kr/news/articleView.html?idxno=89446
 https://www.electimes.com/news/articleView.html?idxno=375355
 https://www.electimes.com/news/articleView.html?idxno=375356
@@ -2485,6 +2488,7 @@ https://www.kmib.co.kr/article/20261202500624
 https://www.kmib.co.kr/article/20261204500284
 https://www.kmib.co.kr/article/20261206500042
 https://www.kmib.co.kr/article/20261207500390
+https://www.kmib.co.kr/article/20261207501746
 https://www.knnews.co.kr/news/articleView.php?idxno=1556157
 https://www.koreaittimes.com/news/articleView.html?idxno=159683
 https://www.koreareport.co.kr/news/articleView.html?idxno=54876
@@ -3466,6 +3470,7 @@ https://www.segye.com/newsView/20261206509801?OutUrl=naver
 https://www.segye.com/newsView/20261207504587?OutUrl=naver
 https://www.segye.com/newsView/20261207515165?OutUrl=naver
 https://www.segye.com/newsView/20261207517386?OutUrl=naver
+https://www.segye.com/newsView/20261208500587?OutUrl=naver
 https://www.sentv.co.kr/article/view/sentv202611190091
 https://www.sentv.co.kr/article/view/sentv202611200123
 https://www.sentv.co.kr/article/view/sentv202611210002

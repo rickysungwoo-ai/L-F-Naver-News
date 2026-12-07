@@ -203,6 +203,8 @@ http://www.finomy.com/news/articleView.html?idxno=267958
 http://www.finomy.com/news/articleView.html?idxno=268124
 http://www.finomy.com/news/articleView.html?idxno=268784
 http://www.finomy.com/news/articleView.html?idxno=269006
+http://www.finomy.com/news/articleView.html?idxno=269010
+http://www.finomy.com/news/articleView.html?idxno=269170
 http://www.ftoday.co.kr/news/articleView.html?idxno=371354
 http://www.gjdream.com/news/articleView.html?idxno=674463
 http://www.gjdream.com/news/articleView.html?idxno=674936
@@ -245,6 +247,7 @@ http://www.hansbiz.co.kr/news/articleView.html?idxno=890766
 http://www.hansbiz.co.kr/news/articleView.html?idxno=890885
 http://www.hansbiz.co.kr/news/articleView.html?idxno=891007
 http://www.hansbiz.co.kr/news/articleView.html?idxno=891281
+http://www.hansbiz.co.kr/news/articleView.html?idxno=891312
 http://www.hellodd.com/news/articleView.html?idxno=114138
 http://www.ifs.or.kr/bbs/board.php?bo_table=research&wr_id=11407
 http://www.ikld.kr/news/articleView.html?idxno=344593
@@ -376,6 +379,7 @@ http://www.kjdaily.com/article.php?aid=1796483014694507276
 http://www.kjdaily.com/article.php?aid=1796518031694490276
 http://www.kjdaily.com/article.php?aid=1796569727694541276
 http://www.kjdaily.com/article.php?aid=1796614760694664276
+http://www.kjdaily.com/article.php?aid=1796630795694679276
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.22004006769
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
@@ -569,6 +573,7 @@ http://www.sisafocus.co.kr/news/articleView.html?idxno=367990
 http://www.sisafocus.co.kr/news/articleView.html?idxno=368004
 http://www.sisafocus.co.kr/news/articleView.html?idxno=368360
 http://www.sisafocus.co.kr/news/articleView.html?idxno=368368
+http://www.sisafocus.co.kr/news/articleView.html?idxno=368590
 http://www.smedaily.co.kr/news/articleView.html?idxno=366429
 http://www.smedaily.co.kr/news/articleView.html?idxno=366697
 http://www.smedaily.co.kr/news/articleView.html?idxno=366761
@@ -761,6 +766,7 @@ https://biz.sbs.co.kr/article_hub/20000351073?division=NAVER
 https://biz.sbs.co.kr/article_hub/20000351086?division=NAVER
 https://biz.sbs.co.kr/article_hub/20000351094?division=NAVER
 https://biz.sbs.co.kr/article_hub/20000351105?division=NAVER
+https://biz.sbs.co.kr/article_hub/20000351279?division=NAVER
 https://bizhankook.com/articles/140202.html
 https://byline.network/?p=9004111222628743
 https://daily.hankooki.com/news/articleView.html?idxno=1426642
@@ -811,6 +817,8 @@ https://futurechosun.com/?p=167864
 https://futurechosun.com/?p=167910
 https://futurechosun.com/?p=168796
 https://futurechosun.com/?p=168812
+https://futurechosun.com/?p=168903
+https://futurechosun.com/?p=169003
 https://gw.newdaily.co.kr/site/data/html/2026/12/07/2026120750227.html
 https://hbnpress.com/news/view/1065585239752186
 https://ilyo.co.kr/?ac=article_view&entry_id=513777
@@ -995,6 +1003,7 @@ https://sports.hankooki.com/news/articleView.html?idxno=6943988
 https://sports.hankooki.com/news/articleView.html?idxno=6943992
 https://sports.hankooki.com/news/articleView.html?idxno=6944348
 https://sports.hankooki.com/news/articleView.html?idxno=6944467
+https://sports.hankooki.com/news/articleView.html?idxno=6944927
 https://sports.khan.co.kr/article/202611202109003?pt=nv
 https://sports.khan.co.kr/article/202611250605006?pt=nv
 https://sports.khan.co.kr/article/202611260100006?pt=nv
@@ -1117,6 +1126,7 @@ https://www.ajunews.com/view/20261204111439274
 https://www.ajunews.com/view/20261204133813466
 https://www.ajunews.com/view/20261206105526199
 https://www.ajunews.com/view/20261207134701520
+https://www.ajunews.com/view/20261207145258893
 https://www.apnews.kr/news/articleView.html?idxno=3053330
 https://www.apnews.kr/news/articleView.html?idxno=3053405
 https://www.apnews.kr/news/articleView.html?idxno=3053415
@@ -1229,6 +1239,7 @@ https://www.busan.com/view/busan/view.php?code=2026120113391384647
 https://www.busan.com/view/busan/view.php?code=2026120317431288699
 https://www.busan.com/view/busan/view.php?code=2026120612230441266
 https://www.busan.com/view/busan/view.php?code=2026120714310886251
+https://www.busan.com/view/busan/view.php?code=2026120718134563034
 https://www.businesskorea.co.kr/news/articleView.html?idxno=281672
 https://www.businesskorea.co.kr/news/articleView.html?idxno=281841
 https://www.businesskorea.co.kr/news/articleView.html?idxno=281954
@@ -1574,6 +1585,7 @@ https://www.dt.co.kr/article/12099044?ref=naver
 https://www.dt.co.kr/article/12099070?ref=naver
 https://www.dt.co.kr/article/12099164?ref=naver
 https://www.dt.co.kr/article/12099188?ref=naver
+https://www.dt.co.kr/article/12099372?ref=naver
 https://www.dynews.co.kr/news/articleView.html?idxno=875831
 https://www.dynews.co.kr/news/articleView.html?idxno=876902
 https://www.dynews.co.kr/news/articleView.html?idxno=877218
@@ -1895,6 +1907,7 @@ https://www.fnnews.com/news/202612061814043471
 https://www.fnnews.com/news/202612061828470971
 https://www.fnnews.com/news/202612071039343999
 https://www.fnnews.com/news/202612071213170097
+https://www.fnnews.com/news/202612071825097335
 https://www.fntimes.com/html/view.php?ud=202611261038487746179ad43907_18
 https://www.fntimes.com/html/view.php?ud=20261127070952582141825007d_18
 https://www.fntimes.com/html/view.php?ud=202611271611323227fa6b69a559_18
@@ -1913,6 +1926,7 @@ https://www.fntoday.co.kr/news/articleView.html?idxno=400114
 https://www.fntoday.co.kr/news/articleView.html?idxno=400160
 https://www.fntoday.co.kr/news/articleView.html?idxno=402896
 https://www.fntoday.co.kr/news/articleView.html?idxno=403898
+https://www.fntoday.co.kr/news/articleView.html?idxno=404251
 https://www.ftimes.kr/news/articleView.html?idxno=41363
 https://www.ftimes.kr/news/articleView.html?idxno=41419
 https://www.ftimes.kr/news/articleView.html?idxno=41506
@@ -1965,6 +1979,7 @@ https://www.g-enews.com/view.php?ud=202612061843267683fbbec65dfb_1
 https://www.g-enews.com/view.php?ud=20261207094341559344093b5d4e_1
 https://www.g-enews.com/view.php?ud=202612071024375550923c501012_1
 https://www.g-enews.com/view.php?ud=202612071355573489923c501012_1
+https://www.g-enews.com/view.php?ud=20261207181905149fbbec65dfb_1
 https://www.gametoc.co.kr/news/articleView.html?idxno=113308
 https://www.gametoc.co.kr/news/articleView.html?idxno=113784
 https://www.gamevu.co.kr/news/articleView.html?idxno=62463
@@ -2017,6 +2032,7 @@ https://www.goodkyung.com/news/articleView.html?idxno=293968
 https://www.goodkyung.com/news/articleView.html?idxno=294022
 https://www.goodkyung.com/news/articleView.html?idxno=294025
 https://www.goodkyung.com/news/articleView.html?idxno=294112
+https://www.goodkyung.com/news/articleView.html?idxno=294276
 https://www.goodnews1.com/news/articleView.html?idxno=466542
 https://www.goodnews1.com/news/articleView.html?idxno=466646
 https://www.goodnews1.com/news/articleView.html?idxno=466708
@@ -2042,6 +2058,8 @@ https://www.gukjenews.com/news/articleView.html?idxno=3772937
 https://www.gukjenews.com/news/articleView.html?idxno=3773119
 https://www.gukjenews.com/news/articleView.html?idxno=3773294
 https://www.hani.co.kr/arti/economy/economy_general/1290682.html
+https://www.hani.co.kr/arti/economy/it/1290931.html
+https://www.hani.co.kr/arti/economy/marketing/1290932.html
 https://www.hani.co.kr/arti/opinion/editorial/1289814.html
 https://www.hani.co.kr/arti/sports/baseball/1288491.html
 https://www.hani.co.kr/arti/sports/sports_general/1290736.html
@@ -2109,6 +2127,7 @@ https://www.hidomin.com/news/articleView.html?idxno=731340
 https://www.hidomin.com/news/articleView.html?idxno=732075
 https://www.hidomin.com/news/articleView.html?idxno=732144
 https://www.hidomin.com/news/articleView.html?idxno=732569
+https://www.hidomin.com/news/articleView.html?idxno=732705
 https://www.hinews.co.kr/view.php?ud=202611221341082353cd8b879b3c_48
 https://www.housingherald.co.kr/news/articleView.html?idxno=63598
 https://www.huffingtonpost.kr/article/262238
@@ -2116,6 +2135,7 @@ https://www.huffingtonpost.kr/article/262359
 https://www.huffingtonpost.kr/article/262374
 https://www.huffingtonpost.kr/article/262475
 https://www.huffingtonpost.kr/article/262614
+https://www.huffingtonpost.kr/article/262721
 https://www.ibabynews.com/news/articleView.html?idxno=157130
 https://www.ibabynews.com/news/articleView.html?idxno=157644
 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562142
@@ -2154,6 +2174,7 @@ https://www.industrynews.co.kr/news/articleView.html?idxno=90118
 https://www.industrynews.co.kr/news/articleView.html?idxno=90302
 https://www.industrynews.co.kr/news/articleView.html?idxno=90499
 https://www.industrynews.co.kr/news/articleView.html?idxno=90872
+https://www.industrynews.co.kr/news/articleView.html?idxno=90990
 https://www.insidevina.com/news/articleView.html?idxno=44573
 https://www.insight.co.kr/news/582849
 https://www.insight.co.kr/news/583516
@@ -2596,6 +2617,7 @@ https://www.medigatenews.com/news/495262455
 https://www.medipana.com/news/articleView.html?idxno=422874
 https://www.medipana.com/news/articleView.html?idxno=423223
 https://www.medipana.com/news/articleView.html?idxno=423452
+https://www.medipana.com/news/articleView.html?idxno=423570
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565355506730
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574906756828
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583914602862
@@ -2794,6 +2816,7 @@ https://www.news1.kr/industry/general-industry/6369519
 https://www.news1.kr/industry/general-industry/6369624
 https://www.news1.kr/industry/general-industry/6370319
 https://www.news1.kr/industry/general-industry/6376818
+https://www.news1.kr/industry/general-industry/6378727
 https://www.news1.kr/industry/sb-founded/6370946
 https://www.news1.kr/it-science/cc-newmedia/6361809
 https://www.news1.kr/it-science/internet-platform/6368563
@@ -2805,6 +2828,7 @@ https://www.news1.kr/local/daegu-gyeongbuk/6376485
 https://www.news1.kr/local/gwangju-jeonnam/6364390
 https://www.news1.kr/local/gwangju-jeonnam/6376391
 https://www.news1.kr/local/kangwon/6378185
+https://www.news1.kr/politics/assembly/6378768
 https://www.news1.kr/society/court-prosecution/6363437
 https://www.news1.kr/society/court-prosecution/6367667
 https://www.news1.kr/world/usa-canada/6363490
@@ -2889,6 +2913,8 @@ https://www.newsian.co.kr/news/articleView.html?idxno=102458
 https://www.newsian.co.kr/news/articleView.html?idxno=102569
 https://www.newsian.co.kr/news/articleView.html?idxno=102585
 https://www.newsian.co.kr/news/articleView.html?idxno=102676
+https://www.newsian.co.kr/news/articleView.html?idxno=102767
+https://www.newsian.co.kr/news/articleView.html?idxno=102776
 https://www.newsinside.kr/news/articleView.html?idxno=5051087
 https://www.newsinside.kr/news/articleView.html?idxno=5051978
 https://www.newsinside.kr/news/articleView.html?idxno=5051987
@@ -2944,6 +2970,7 @@ https://www.newsis.com/view/NISX20261206_0003897307
 https://www.newsis.com/view/NISX20261206_0003897428
 https://www.newsis.com/view/NISX20261206_0003897575
 https://www.newsis.com/view/NISX20261207_0003898986
+https://www.newsis.com/view/NISX20261207_0003899136
 https://www.newspenguin.com/news/articleView.html?idxno=22505
 https://www.newspim.com/news/view/20261118000541
 https://www.newspim.com/news/view/20261118001124
@@ -2988,6 +3015,7 @@ https://www.newspim.com/news/view/20261207000557
 https://www.newspost.kr/news/articleView.html?idxno=227582
 https://www.newspost.kr/news/articleView.html?idxno=228014
 https://www.newspost.kr/news/articleView.html?idxno=228048
+https://www.newspost.kr/news/articleView.html?idxno=228175
 https://www.newsq.co.kr/news/articleView.html?idxno=501172
 https://www.newsquest.co.kr/news/articleView.html?idxno=305517
 https://www.newsquest.co.kr/news/articleView.html?idxno=305547
@@ -2999,6 +3027,7 @@ https://www.newsquest.co.kr/news/articleView.html?idxno=305627
 https://www.newsquest.co.kr/news/articleView.html?idxno=305661
 https://www.newsquest.co.kr/news/articleView.html?idxno=306133
 https://www.newsquest.co.kr/news/articleView.html?idxno=306483
+https://www.newstnt.com/news/articleView.html?idxno=732777
 https://www.newstopkorea.com/ko-kr/articles/49220
 https://www.newstopkorea.com/ko-kr/articles/49284
 https://www.newstopkorea.com/ko-kr/articles/49348
@@ -3056,6 +3085,7 @@ https://www.newsworks.co.kr/news/articleView.html?idxno=905591
 https://www.newsworks.co.kr/news/articleView.html?idxno=905678
 https://www.newsworks.co.kr/news/articleView.html?idxno=905715
 https://www.newsworks.co.kr/news/articleView.html?idxno=905824
+https://www.newsworks.co.kr/news/articleView.html?idxno=905857
 https://www.nextdaily.co.kr/news/articleView.html?idxno=255338
 https://www.ngonews.kr/news/articleView.html?idxno=244461
 https://www.niceeconomy.co.kr/news/articleView.html?idxno=91881
@@ -3338,6 +3368,8 @@ https://www.sedaily.com/article/20123187?ref=naver
 https://www.sedaily.com/article/20123319?ref=naver
 https://www.sedaily.com/article/20123542?ref=naver
 https://www.sedaily.com/article/20123574?ref=naver
+https://www.sedaily.com/article/20123765?ref=naver
+https://www.sedaily.com/article/20123802?ref=naver
 https://www.segye.com/newsView/20261118516643?OutUrl=naver
 https://www.segye.com/newsView/20261118516754?OutUrl=naver
 https://www.segye.com/newsView/20261118521045?OutUrl=naver
@@ -3432,6 +3464,7 @@ https://www.shinailbo.co.kr/news/articleView.html?idxno=5091068
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5091157
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5091510
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5092110
+https://www.shinailbo.co.kr/news/articleView.html?idxno=5092372
 https://www.sidae.com/article/2026111714214050843
 https://www.sidae.com/article/2026111714594514642
 https://www.sidae.com/article/2026111809210855744
@@ -3826,6 +3859,7 @@ https://www.wikileaks-kr.org/news/articleView.html?idxno=195204
 https://www.wikileaks-kr.org/news/articleView.html?idxno=195379
 https://www.wikileaks-kr.org/news/articleView.html?idxno=195621
 https://www.wikileaks-kr.org/news/articleView.html?idxno=195861
+https://www.wikileaks-kr.org/news/articleView.html?idxno=195908
 https://www.wikitree.co.kr/articles/1173165
 https://www.wikitree.co.kr/articles/1175917
 https://www.wikitree.co.kr/articles/1176037
@@ -3855,6 +3889,7 @@ https://www.wolyo.co.kr/news/articleView.html?idxno=321681
 https://www.womaneconomy.co.kr/news/articleView.html?idxno=261515
 https://www.womaneconomy.co.kr/news/articleView.html?idxno=261933
 https://www.womaneconomy.co.kr/news/articleView.html?idxno=262017
+https://www.womaneconomy.co.kr/news/articleView.html?idxno=262043
 https://www.womennews.co.kr/news/articleView.html?idxno=284669
 https://www.womennews.co.kr/news/articleView.html?idxno=284830
 https://www.womennews.co.kr/news/articleView.html?idxno=285315
@@ -3862,6 +3897,7 @@ https://www.womennews.co.kr/news/articleView.html?idxno=285327
 https://www.womentimes.co.kr/news/articleView.html?idxno=108214
 https://www.womentimes.co.kr/news/articleView.html?idxno=108509
 https://www.woodkorea.co.kr/news/articleView.html?idxno=92768
+https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070073&t=NNv
 https://www.xportsnews.com/article/2222187
 https://www.xportsnews.com/article/2222840
 https://www.xportsnews.com/article/2224020

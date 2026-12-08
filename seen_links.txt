@@ -329,6 +329,7 @@ http://www.issuenbiz.com/news/articleView.html?idxno=82167
 http://www.issuenbiz.com/news/articleView.html?idxno=82222
 http://www.issuenbiz.com/news/articleView.html?idxno=82312
 http://www.issuenbiz.com/news/articleView.html?idxno=82403
+http://www.issuenbiz.com/news/articleView.html?idxno=82438
 http://www.jeonmin.co.kr/news/articleView.html?idxno=450845
 http://www.jndn.com/article.php?aid=1795425848443645003
 http://www.jndn.com/article.php?aid=1795428165443649095
@@ -1704,6 +1705,8 @@ https://www.donga.com/news/Economy/article/all/20261203/135140053/2
 https://www.donga.com/news/Economy/article/all/20261207/135152135/2
 https://www.donga.com/news/Economy/article/all/20261207/135154342/1
 https://www.donga.com/news/Economy/article/all/20261208/135159240/2
+https://www.donga.com/news/Economy/article/all/20261209/135165513/2
+https://www.donga.com/news/Economy/article/all/20261209/135165733/2
 https://www.donga.com/news/Health/article/all/20261123/135077228/1
 https://www.donga.com/news/People/article/all/20261202/135125955/2
 https://www.donga.com/news/Politics/article/all/20261129/135109087/1
@@ -1714,6 +1717,7 @@ https://www.donga.com/news/Society/article/all/20261123/135074509/1
 https://www.donga.com/news/Society/article/all/20261124/135077329/2
 https://www.donga.com/news/Society/article/all/20261206/135151291/2
 https://www.donga.com/news/Sports/article/all/20261208/135162620/1
+https://www.donga.com/news/Sports/article/all/20261209/135165393/2
 https://www.dongponews.net/news/articleView.html?idxno=61823
 https://www.dongponews.net/news/articleView.html?idxno=61852
 https://www.dongponews.net/news/articleView.html?idxno=62039
@@ -2165,6 +2169,7 @@ https://www.g-enews.com/view.php?ud=202612071355573489923c501012_1
 https://www.g-enews.com/view.php?ud=20261207181905149fbbec65dfb_1
 https://www.g-enews.com/view.php?ud=2026120807344742212bd56fbc3c_1
 https://www.g-enews.com/view.php?ud=20261208095622888027fa31d75c_1
+https://www.g-enews.com/view.php?ud=202612082037438426fbbec65dfb_1
 https://www.gametoc.co.kr/news/articleView.html?idxno=113308
 https://www.gametoc.co.kr/news/articleView.html?idxno=113784
 https://www.gamevu.co.kr/news/articleView.html?idxno=62463
@@ -2310,6 +2315,7 @@ https://www.hankyung.com/article/202612086908i
 https://www.hankyung.com/article/2026120869486
 https://www.hankyung.com/article/202612087271i
 https://www.hankyung.com/article/2026120874391
+https://www.hankyung.com/article/2026120874701
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80045
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80054
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80085
@@ -3005,6 +3011,7 @@ https://www.mt.co.kr/tech/2026/12/08/2026120717532436155
 https://www.mt.co.kr/thebio/2026/12/05/2026120416183132026
 https://www.mt.co.kr/world/2026/11/25/2026112421163191880
 https://www.mt.co.kr/world/2026/11/26/2026112609005083113
+https://www.mt.co.kr/world/2026/12/09/2026120819052282024
 https://www.munhwa.com/article/11632515?ref=naver
 https://www.munhwa.com/article/11633019?ref=naver
 https://www.munhwa.com/article/11633318?ref=naver
@@ -4310,6 +4317,7 @@ https://www.ytn.co.kr/_ln/0104_202611240701516110
 https://www.ytn.co.kr/_ln/0104_202611240712374380
 https://www.ytn.co.kr/_ln/0104_202611281028306733
 https://www.ytn.co.kr/_ln/0104_202612082242184325
+https://www.ytn.co.kr/_ln/0104_202612090410535698
 https://www.ytn.co.kr/_ln/0115_202611201920170897
 https://www.ytn.co.kr/_ln/0115_202612040236252539
 https://www.ytn.co.kr/_ln/0115_202612041413505420

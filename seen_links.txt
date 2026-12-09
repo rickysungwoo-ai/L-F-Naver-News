@@ -1640,6 +1640,7 @@ https://www.chosun.com/economy/tech_it/2026/12/01/IDGXEBVEHJHIDPGJ5YGZSEVUX4/?ut
 https://www.chosun.com/economy/tech_it/2026/12/02/ZDXWACC7IVDAFNY3X5WZFXC2ZI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/tech_it/2026/12/04/7V35SYD34BGVNCMUGHLB2GQF6U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/international/international_general/2026/11/30/UM4PFS2YGNB23DDA3XT3S6ABI4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+https://www.chosun.com/international/us/2026/12/10/F7MREAJZ7RHQVEJPS4IAOV3YTM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/national/court_law/2026/11/24/75RUEFF4ZFCA3L57RL45MPU2AY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/national/court_law/2026/11/25/HTMX3UHFBVAZNKIAFQ66RUYZOE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/national/welfare-medical/2026/12/02/BG4FNDFZ55ALDHQXHMCJZIK4QE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -1825,6 +1826,7 @@ https://www.donga.com/news/Economy/article/all/20261208/135159240/2
 https://www.donga.com/news/Economy/article/all/20261209/135165513/2
 https://www.donga.com/news/Economy/article/all/20261209/135165733/2
 https://www.donga.com/news/Economy/article/all/20261209/135171147/2
+https://www.donga.com/news/Economy/article/all/20261210/135173292/2
 https://www.donga.com/news/Health/article/all/20261123/135077228/1
 https://www.donga.com/news/People/article/all/20261202/135125955/2
 https://www.donga.com/news/Politics/article/all/20261129/135109087/1
@@ -2915,6 +2917,7 @@ https://www.kukinews.com/article/view/kuk202612040188
 https://www.kukinews.com/article/view/kuk202612060029
 https://www.kukinews.com/article/view/kuk202612070073
 https://www.kukinews.com/article/view/kuk202612080191?mtm_campaign=naver
+https://www.kukinews.com/article/view/kuk202612090258?mtm_campaign=naver
 https://www.kwnews.co.kr/article/20261206501170
 https://www.kyeonggi.com/article/20261119580658
 https://www.kyeonggi.com/article/20261121580022
@@ -3178,6 +3181,7 @@ https://www.mt.co.kr/industry/2026/12/06/2026120618362352341
 https://www.mt.co.kr/industry/2026/12/07/2026120710534760407
 https://www.mt.co.kr/industry/2026/12/09/2026120814111149518
 https://www.mt.co.kr/industry/2026/12/09/2026120908312588464
+https://www.mt.co.kr/industry/2026/12/10/2026120919260972911
 https://www.mt.co.kr/politics/2026/11/23/2026112217050465427
 https://www.mt.co.kr/politics/2026/11/27/2026112720055653083
 https://www.mt.co.kr/society/2026/11/25/2026112518074672423
@@ -3799,6 +3803,7 @@ https://www.pinpointnews.co.kr/news/articleView.html?idxno=512493
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=512506
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=512567
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=512608
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=512733
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326666
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326717
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326845
@@ -4183,6 +4188,7 @@ https://www.the-today.com/news/articleView.html?idxno=94745
 https://www.the-today.com/news/articleView.html?idxno=94747
 https://www.the-today.com/news/articleView.html?idxno=94812
 https://www.the-today.com/news/articleView.html?idxno=94817
+https://www.the-today.com/news/articleView.html?idxno=94857
 https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611121229342080109120
 https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611160826575680107820
 https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611162009565920104275

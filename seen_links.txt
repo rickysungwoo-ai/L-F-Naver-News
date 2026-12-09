@@ -2405,6 +2405,7 @@ https://www.greened.kr/news/articleView.html?idxno=356476
 https://www.greened.kr/news/articleView.html?idxno=356709
 https://www.greened.kr/news/articleView.html?idxno=356710
 https://www.greened.kr/news/articleView.html?idxno=356931
+https://www.greened.kr/news/articleView.html?idxno=356999
 https://www.gukjenews.com/news/articleView.html?idxno=3757031
 https://www.gukjenews.com/news/articleView.html?idxno=3759342
 https://www.gukjenews.com/news/articleView.html?idxno=3760631
@@ -2478,6 +2479,7 @@ https://www.hankyung.com/article/2026120869486
 https://www.hankyung.com/article/202612087271i
 https://www.hankyung.com/article/2026120874391
 https://www.hankyung.com/article/2026120874701
+https://www.hankyung.com/article/2026120903791
 https://www.hankyung.com/article/202612098214g
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80045
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80054
@@ -4404,6 +4406,7 @@ https://www.vegannews.co.kr/news/article.html?no=417626
 https://www.vegannews.co.kr/news/article.html?no=417722
 https://www.vegannews.co.kr/news/article.html?no=418053
 https://www.vegannews.co.kr/news/article.html?no=418150
+https://www.vegannews.co.kr/news/article.html?no=419413
 https://www.venturesquare.net/1132487/
 https://www.venturesquare.net/1132508/
 https://www.venturesquare.net/1133175/

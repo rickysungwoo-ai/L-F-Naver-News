@@ -1915,6 +1915,7 @@ https://www.donga.com/news/Economy/article/all/20261210/135174681/2
 https://www.donga.com/news/Economy/article/all/20261210/135179665/2
 https://www.donga.com/news/Health/article/all/20261123/135077228/1
 https://www.donga.com/news/People/article/all/20261202/135125955/2
+https://www.donga.com/news/People/article/all/20261211/135181195/2
 https://www.donga.com/news/Politics/article/all/20261129/135109087/1
 https://www.donga.com/news/Politics/article/all/20261130/135111915/2
 https://www.donga.com/news/Politics/article/all/20261210/135174989/2
@@ -2953,6 +2954,7 @@ https://www.kfenews.co.kr/news/articleView.html?idxno=669168
 https://www.kfenews.co.kr/news/articleView.html?idxno=669469
 https://www.kfenews.co.kr/news/articleView.html?idxno=669483
 https://www.kfenews.co.kr/news/articleView.html?idxno=669513
+https://www.kfenews.co.kr/news/articleView.html?idxno=669823
 https://www.kgnews.co.kr/news/article.html?no=920967
 https://www.kgnews.co.kr/news/article.html?no=922231
 https://www.kgnews.co.kr/news/article.html?no=922713
@@ -3084,6 +3086,7 @@ https://www.kyeonggi.com/article/20261129580011
 https://www.kyeonggi.com/article/20261129580290
 https://www.kyeonggi.com/article/20261201580096
 https://www.kyeonggi.com/article/20261202580467
+https://www.kyeonggi.com/article/20261210580648
 https://www.kyeongin.com/article/1775256
 https://www.kyeongin.com/article/1776093
 https://www.kyeongin.com/article/1776471
@@ -4003,6 +4006,7 @@ https://www.pinpointnews.co.kr/news/articleView.html?idxno=512839
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=512857
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=512864
 https://www.pinpointnews.co.kr/news/articleView.html?idxno=513147
+https://www.pinpointnews.co.kr/news/articleView.html?idxno=513164
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326666
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326717
 https://www.pointdaily.co.kr/news/articleView.html?idxno=326845
@@ -4642,6 +4646,8 @@ https://www.vegannews.co.kr/news/article.html?no=417722
 https://www.vegannews.co.kr/news/article.html?no=418053
 https://www.vegannews.co.kr/news/article.html?no=418150
 https://www.vegannews.co.kr/news/article.html?no=419413
+https://www.vegannews.co.kr/news/article.html?no=419890
+https://www.vegannews.co.kr/news/article.html?no=419917
 https://www.venturesquare.net/1132487/
 https://www.venturesquare.net/1132508/
 https://www.venturesquare.net/1133175/

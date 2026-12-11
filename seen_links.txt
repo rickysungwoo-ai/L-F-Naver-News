@@ -1414,6 +1414,7 @@ https://weekly.hankooki.com/news/articleView.html?idxno=7195426
 https://weekly.hankooki.com/news/articleView.html?idxno=7197257
 https://weekly.hankooki.com/news/articleView.html?idxno=7197264
 https://weekly.hankooki.com/news/articleView.html?idxno=7197385
+https://weekly.hankooki.com/news/articleView.html?idxno=7198573
 https://weekly.khan.co.kr/article/202611230600031
 https://weekly.khan.co.kr/article/202611281549001
 https://weekly.khan.co.kr/article/202611282201001
@@ -1492,6 +1493,7 @@ https://www.apnews.kr/news/articleView.html?idxno=3053864
 https://www.apnews.kr/news/articleView.html?idxno=3053871
 https://www.apnews.kr/news/articleView.html?idxno=3053948
 https://www.apnews.kr/news/articleView.html?idxno=3054028
+https://www.apnews.kr/news/articleView.html?idxno=3054095
 https://www.asiaa.co.kr/news/articleView.html?idxno=271802
 https://www.asiaa.co.kr/news/articleView.html?idxno=274899
 https://www.asiaa.co.kr/news/articleView.html?idxno=275026
@@ -1746,6 +1748,7 @@ https://www.cbci.co.kr/news/articleView.html?idxno=635393
 https://www.cbci.co.kr/news/articleView.html?idxno=635441
 https://www.cbci.co.kr/news/articleView.html?idxno=635445
 https://www.cbci.co.kr/news/articleView.html?idxno=635455
+https://www.cbci.co.kr/news/articleView.html?idxno=635663
 https://www.ccdailynews.com/news/articleView.html?idxno=2453111
 https://www.ccdailynews.com/news/articleView.html?idxno=2454385
 https://www.ccdailynews.com/news/articleView.html?idxno=2455822
@@ -1789,6 +1792,7 @@ https://www.chosun.com/economy/industry-company/2026/12/08/RTFTGPNMFZEXJJR6TLWX3
 https://www.chosun.com/economy/industry-company/2026/12/09/SSPN5U4WTJD2BPAECBKSVYGVBY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/industry-company/2026/12/09/T47MG5J7DZHHPOUPO3Y76NMYFA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/industry-company/2026/12/10/V4BQ2RCOCRD73LTET2K3WGDAQA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+https://www.chosun.com/economy/industry-company/2026/12/12/EUE27KGSMVEELBDNRJYOI5CZ2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/money/2026/12/02/MIFAQ6YNIJBVVMBIEAWT5UIM54/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/money/2026/12/11/S6SZQNIG2BCEFESNLHLOVBEO2M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 https://www.chosun.com/economy/stock-finance/2026/11/23/V5DLSBKXWRFCDNI522LM3JQFUM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -1914,6 +1918,7 @@ https://www.ddaily.co.kr/page/view/2026120617582377428
 https://www.ddaily.co.kr/page/view/2026120815135401903
 https://www.ddaily.co.kr/page/view/2026121017464615239
 https://www.ddaily.co.kr/page/view/2026121018090627902
+https://www.ddaily.co.kr/page/view/2026121123120466350
 https://www.delighti.co.kr/news/articleView.html?idxno=125265
 https://www.delighti.co.kr/news/articleView.html?idxno=125441
 https://www.delighti.co.kr/news/articleView.html?idxno=125493
@@ -2641,6 +2646,7 @@ https://www.greened.kr/news/articleView.html?idxno=356710
 https://www.greened.kr/news/articleView.html?idxno=356931
 https://www.greened.kr/news/articleView.html?idxno=356999
 https://www.greened.kr/news/articleView.html?idxno=357015
+https://www.greened.kr/news/articleView.html?idxno=357269
 https://www.gukjenews.com/news/articleView.html?idxno=3757031
 https://www.gukjenews.com/news/articleView.html?idxno=3759342
 https://www.gukjenews.com/news/articleView.html?idxno=3760631

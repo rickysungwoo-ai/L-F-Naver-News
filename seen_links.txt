@@ -375,6 +375,7 @@ http://www.inews24.com/view/2035343
 http://www.inews24.com/view/2035455
 http://www.inews24.com/view/2036098
 http://www.inews24.com/view/2036262
+http://www.inews24.com/view/2036521
 http://www.inews24.com/view/2036659
 http://www.issuenbiz.com/news/articleView.html?idxno=81852
 http://www.issuenbiz.com/news/articleView.html?idxno=81864
@@ -1111,6 +1112,7 @@ https://it.chosun.com/news/articleView.html?idxno=3000000002622
 https://it.chosun.com/news/articleView.html?idxno=3000000002641
 https://it.chosun.com/news/articleView.html?idxno=3000000002824
 https://it.chosun.com/news/articleView.html?idxno=3000000002888
+https://it.chosun.com/news/articleView.html?idxno=3000000002968
 https://it.chosun.com/news/articleView.html?idxno=3000000003071
 https://it.chosun.com/news/articleView.html?idxno=3000000003183
 https://it.donga.com/109957/
@@ -1308,6 +1310,7 @@ https://platum.kr/archives/300627
 https://platum.kr/archives/300886
 https://realty.chosun.com/site/data/html_dir/2026/11/20/2026112002005.html
 https://realty.chosun.com/site/data/html_dir/2026/11/23/2026112301642.html
+https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100849.html
 https://sateconomy.co.kr/news/view/1065538921275225
 https://sateconomy.co.kr/news/view/1065565552551100
 https://sateconomy.co.kr/news/view/1065574337850682
@@ -3452,6 +3455,7 @@ https://www.mk.co.kr/article/12231272
 https://www.mk.co.kr/article/12231320
 https://www.mk.co.kr/article/12232227
 https://www.mk.co.kr/article/12232299
+https://www.mk.co.kr/article/12232446
 https://www.moneystorm.kr/news/articleView.html?idxno=8605
 https://www.moneystorm.kr/news/articleView.html?idxno=8626
 https://www.moneystorm.kr/news/articleView.html?idxno=8649
@@ -4468,6 +4472,7 @@ https://www.sisajournal-e.com/news/articleView.html?idxno=425596
 https://www.sisajournal-e.com/news/articleView.html?idxno=425598
 https://www.sisajournal-e.com/news/articleView.html?idxno=425638
 https://www.sisajournal-e.com/news/articleView.html?idxno=425640
+https://www.sisajournal-e.com/news/articleView.html?idxno=425739
 https://www.sisajournal.com/news/articleView.html?idxno=394722
 https://www.sisajournal.com/news/articleView.html?idxno=396398
 https://www.sisajournal.com/news/articleView.html?idxno=397034

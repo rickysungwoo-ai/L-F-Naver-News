@@ -493,6 +493,7 @@ http://www.kjdaily.com/article.php?aid=1796915139695158276
 http://www.kjdaily.com/article.php?aid=1796960736695170276
 http://www.kjdaily.com/article.php?aid=1796989733695183276
 http://www.kjdaily.com/article.php?aid=1797001527695188276
+http://www.kjdaily.com/article.php?aid=1797045400695186276
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.22004006769
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
@@ -595,6 +596,7 @@ http://www.newsprime.co.kr/news/article.html?no=757699
 http://www.newsprime.co.kr/news/article.html?no=757897
 http://www.newsprime.co.kr/news/article.html?no=757981
 http://www.newsprime.co.kr/news/article.html?no=758035
+http://www.newsprime.co.kr/news/article.html?no=758967
 http://www.newsroad.co.kr/news/articleView.html?idxno=68021
 http://www.newsroad.co.kr/news/articleView.html?idxno=68100
 http://www.newsroad.co.kr/news/articleView.html?idxno=68203
@@ -4412,6 +4414,7 @@ https://www.sentv.co.kr/article/view/sentv202612040121
 https://www.sentv.co.kr/article/view/sentv202612050007
 https://www.sentv.co.kr/article/view/sentv202612060003
 https://www.sentv.co.kr/article/view/sentv202612060006
+https://www.sentv.co.kr/article/view/sentv202612120020
 https://www.seoul.co.kr/news/economy/2026/11/26/20261126001005?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/industry/2026/11/20/20261120032006?wlog_tag3=naver
 https://www.seoul.co.kr/news/economy/industry/2026/11/22/20261122500086?wlog_tag3=naver
@@ -4805,6 +4808,7 @@ https://www.tokenpost.kr/news/blockchain/450163
 https://www.tokenpost.kr/news/blockchain/450551
 https://www.tokenpost.kr/news/blockchain/452815
 https://www.tokenpost.kr/news/blockchain/453312
+https://www.tokenpost.kr/news/blockchain/453805
 https://www.tokenpost.kr/news/insights/441887
 https://www.tokenpost.kr/news/insights/442354
 https://www.tokenpost.kr/news/insights/445157

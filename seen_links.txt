@@ -1341,6 +1341,7 @@ https://sateconomy.co.kr/news/view/1065579998159637
 https://sateconomy.co.kr/news/view/1065603174167482
 https://sateconomy.co.kr/news/view/1065605260906856
 https://sateconomy.co.kr/news/view/1065613346481307
+https://sateconomy.co.kr/news/view/1065618074615858
 https://sateconomy.co.kr/news/view/1065624397677952
 https://shindonga.donga.com/3/all/13/6467146/1
 https://sjbnews.com/news/news.php?number=893040
@@ -1682,6 +1683,7 @@ https://www.businessplus.kr/news/articleView.html?idxno=120163
 https://www.businessplus.kr/news/articleView.html?idxno=120366
 https://www.businessplus.kr/news/articleView.html?idxno=120974
 https://www.businessplus.kr/news/articleView.html?idxno=121096
+https://www.businessplus.kr/news/articleView.html?idxno=121369
 https://www.businesspost.co.kr/BP?command=article_view&num=450773
 https://www.businesspost.co.kr/BP?command=article_view&num=451456
 https://www.businesspost.co.kr/BP?command=article_view&num=451653
@@ -1784,6 +1786,7 @@ https://www.cbci.co.kr/news/articleView.html?idxno=635441
 https://www.cbci.co.kr/news/articleView.html?idxno=635445
 https://www.cbci.co.kr/news/articleView.html?idxno=635455
 https://www.cbci.co.kr/news/articleView.html?idxno=635663
+https://www.cbci.co.kr/news/articleView.html?idxno=635811
 https://www.ccdailynews.com/news/articleView.html?idxno=2453111
 https://www.ccdailynews.com/news/articleView.html?idxno=2454385
 https://www.ccdailynews.com/news/articleView.html?idxno=2455822
@@ -5186,4 +5189,5 @@ https://zdnet.co.kr/view/?no=20261208163503
 https://zdnet.co.kr/view/?no=20261209081559
 https://zdnet.co.kr/view/?no=20261209084635
 https://zdnet.co.kr/view/?no=20261210225530
+https://zdnet.co.kr/view/?no=20261211172924
 https://zdnet.co.kr/view/?no=20261212110241

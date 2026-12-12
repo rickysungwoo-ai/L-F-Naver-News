@@ -1151,6 +1151,7 @@ https://m.sports.naver.com/basketball/article/065/0000305251
 https://m.sports.naver.com/basketball/article/065/0000305332
 https://m.sports.naver.com/basketball/article/065/0000305361
 https://m.sports.naver.com/basketball/article/065/0000305407
+https://m.sports.naver.com/basketball/article/065/0000306077
 https://magazine.hankyung.com/business/article/202611169078b
 https://magazine.hankyung.com/business/article/202611185585b
 https://magazine.hankyung.com/business/article/202611246585b
@@ -1875,6 +1876,7 @@ https://www.cstimes.com/news/articleView.html?idxno=731269
 https://www.daejonilbo.com/news/articleView.html?idxno=2316008
 https://www.daejonilbo.com/news/articleView.html?idxno=2316425
 https://www.daejonilbo.com/news/articleView.html?idxno=2317883
+https://www.daejonilbo.com/news/articleView.html?idxno=2320196
 https://www.dailian.co.kr/news/view/1717263/?sc=Naver
 https://www.dailian.co.kr/news/view/1717280/?sc=Naver
 https://www.dailian.co.kr/news/view/1717295/?sc=Naver
@@ -2697,6 +2699,8 @@ https://www.gukjenews.com/news/articleView.html?idxno=3773119
 https://www.gukjenews.com/news/articleView.html?idxno=3773294
 https://www.gukjenews.com/news/articleView.html?idxno=3779008
 https://www.gukjenews.com/news/articleView.html?idxno=3779030
+https://www.gukjenews.com/news/articleView.html?idxno=3780098
+https://www.gukjenews.com/news/articleView.html?idxno=3780106
 https://www.hani.co.kr/arti/economy/car/1291167.html
 https://www.hani.co.kr/arti/economy/economy_general/1290682.html
 https://www.hani.co.kr/arti/economy/economy_general/1290965.html
@@ -2768,6 +2772,7 @@ https://www.hankyung.com/article/2026120903791
 https://www.hankyung.com/article/202612098214g
 https://www.hankyung.com/article/2026121150931
 https://www.hankyung.com/article/2026121151861
+https://www.hankyung.com/article/202612115395i
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80045
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80054
 https://www.hanyangeconomy.com/news/articleView.html?idxno=80085
@@ -3231,6 +3236,7 @@ https://www.ksilbo.co.kr/news/articleView.html?idxno=1074248
 https://www.ksilbo.co.kr/news/articleView.html?idxno=1074359
 https://www.ksilbo.co.kr/news/articleView.html?idxno=1074594
 https://www.ksilbo.co.kr/news/articleView.html?idxno=1074977
+https://www.ksilbo.co.kr/news/articleView.html?idxno=1075006
 https://www.ksmnews.co.kr/news/view.php?idx=630224
 https://www.ksmnews.co.kr/news/view.php?idx=630568
 https://www.ksmnews.co.kr/news/view.php?idx=631739
@@ -4020,6 +4026,7 @@ https://www.obsnews.co.kr/news/articleView.html?idxno=1546455
 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003286585&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003286933&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290864&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293720&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 https://www.pennmike.com/news/articleView.html?idxno=132578
 https://www.pennmike.com/news/articleView.html?idxno=132831
 https://www.pennmike.com/news/articleView.html?idxno=133579

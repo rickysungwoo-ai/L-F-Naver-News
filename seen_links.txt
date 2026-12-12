@@ -494,6 +494,8 @@ http://www.kjdaily.com/article.php?aid=1796960736695170276
 http://www.kjdaily.com/article.php?aid=1796989733695183276
 http://www.kjdaily.com/article.php?aid=1797001527695188276
 http://www.kjdaily.com/article.php?aid=1797045400695186276
+http://www.kjdaily.com/article.php?aid=1797088038695207276
+http://www.kjdaily.com/article.php?aid=1797088220695206276
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.22004006769
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
@@ -1787,6 +1789,7 @@ https://www.cbci.co.kr/news/articleView.html?idxno=635445
 https://www.cbci.co.kr/news/articleView.html?idxno=635455
 https://www.cbci.co.kr/news/articleView.html?idxno=635663
 https://www.cbci.co.kr/news/articleView.html?idxno=635811
+https://www.cbci.co.kr/news/articleView.html?idxno=635827
 https://www.ccdailynews.com/news/articleView.html?idxno=2453111
 https://www.ccdailynews.com/news/articleView.html?idxno=2454385
 https://www.ccdailynews.com/news/articleView.html?idxno=2455822
@@ -2149,6 +2152,7 @@ https://www.econovill.com/news/articleView.html?idxno=759746
 https://www.econovill.com/news/articleView.html?idxno=759912
 https://www.econovill.com/news/articleView.html?idxno=760031
 https://www.econovill.com/news/articleView.html?idxno=760129
+https://www.econovill.com/news/articleView.html?idxno=760592
 https://www.edaily.co.kr/News/Read?newsId=01167686645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=01203766645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 https://www.edaily.co.kr/News/Read?newsId=01213606645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -4754,6 +4758,8 @@ https://www.thefairnews.co.kr/news/articleView.html?idxno=96239
 https://www.thefairnews.co.kr/news/articleView.html?idxno=96466
 https://www.thefairnews.co.kr/news/articleView.html?idxno=97377
 https://www.thefairnews.co.kr/news/articleView.html?idxno=97379
+https://www.thefairnews.co.kr/news/articleView.html?idxno=97383
+https://www.thefairnews.co.kr/news/articleView.html?idxno=97425
 https://www.theguru.co.kr/news/article.html?no=110044
 https://www.theguru.co.kr/news/article.html?no=110101
 https://www.theguru.co.kr/news/article.html?no=110231

@@ -751,6 +751,7 @@ http://www.smedaily.co.kr/news/articleView.html?idxno=367089
 http://www.smedaily.co.kr/news/articleView.html?idxno=367259
 http://www.smedaily.co.kr/news/articleView.html?idxno=367264
 http://www.smedaily.co.kr/news/articleView.html?idxno=367413
+http://www.spochoo.com/news/articleView.html?idxno=132933
 http://www.srtimes.kr/news/articleView.html?idxno=218140
 http://www.srtimes.kr/news/articleView.html?idxno=218238
 http://www.srtimes.kr/news/articleView.html?idxno=218240
@@ -1436,6 +1437,7 @@ https://weekly.donga.com/3/all/11/6481000/1
 https://weekly.donga.com/3/all/11/6489277/1
 https://weekly.donga.com/3/all/11/6489394/1
 https://weekly.donga.com/3/all/11/6497626/1
+https://weekly.hankooki.com/news/articleView.html?idxno=7193642
 https://weekly.hankooki.com/news/articleView.html?idxno=7194930
 https://weekly.hankooki.com/news/articleView.html?idxno=7195360
 https://weekly.hankooki.com/news/articleView.html?idxno=7195426
@@ -1509,6 +1511,7 @@ https://www.ajunews.com/view/20261209134438673
 https://www.ajunews.com/view/20261209210854348
 https://www.ajunews.com/view/20261210112117669
 https://www.ajunews.com/view/20261212003543883
+https://www.ajunews.com/view/20261212205257992
 https://www.apnews.kr/news/articleView.html?idxno=3053330
 https://www.apnews.kr/news/articleView.html?idxno=3053405
 https://www.apnews.kr/news/articleView.html?idxno=3053415
@@ -3086,6 +3089,7 @@ https://www.joongangenews.com/news/articleView.html?idxno=569947
 https://www.joongangenews.com/news/articleView.html?idxno=570077
 https://www.joongangenews.com/news/articleView.html?idxno=570115
 https://www.joongangenews.com/news/articleView.html?idxno=570141
+https://www.joongangenews.com/news/articleView.html?idxno=570705
 https://www.joongboo.com/news/articleView.html?idxno=363745085
 https://www.joongdo.co.kr/web/view.php?key=20261125010008709
 https://www.junggi.co.kr/news/articleView.html?idxno=38557
@@ -3434,6 +3438,7 @@ https://www.metroseoul.co.kr/article/20261209500655
 https://www.metroseoul.co.kr/article/20261210500590
 https://www.metroseoul.co.kr/article/20261210501141
 https://www.metroseoul.co.kr/article/20261211500323
+https://www.mfgkr.com/news/articleView.html?idxno=28589
 https://www.mhns.co.kr/news/articleView.html?idxno=770155
 https://www.mhns.co.kr/news/articleView.html?idxno=771586
 https://www.mk.co.kr/article/12207917

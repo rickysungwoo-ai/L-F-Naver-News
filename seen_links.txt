@@ -60,6 +60,7 @@ http://www.beyondpost.co.kr/view.php?ud=202612021053263079205868f676_30
 http://www.beyondpost.co.kr/view.php?ud=2026120422094366524c878f8fa1_30
 http://www.beyondpost.co.kr/view.php?ud=2026120615352710384c878f8fa1_30
 http://www.beyondpost.co.kr/view.php?ud=2026120806304712082aaae0046f_30
+http://www.beyondpost.co.kr/view.php?ud=2026121315470083274c878f8fa1_30
 http://www.biztribune.co.kr/news/articleView.html?idxno=362761
 http://www.biztribune.co.kr/news/articleView.html?idxno=362958
 http://www.biztribune.co.kr/news/articleView.html?idxno=362968
@@ -2689,8 +2690,11 @@ https://www.g-enews.com/view.php?ud=202612111040033916b90aa72290_1
 https://www.g-enews.com/view.php?ud=202612111423286827fa31d75c_1
 https://www.g-enews.com/view.php?ud=202612111442507717139bf6e4b2_1
 https://www.g-enews.com/view.php?ud=202612120944079062fbbec65dfb_1
+https://www.g-enews.com/view.php?ud=202612131706491504fbbec65dfb_1
+https://www.g-enews.com/view.php?ud=2026121320373890472bd56fbc3c_1
 https://www.gametoc.co.kr/news/articleView.html?idxno=113308
 https://www.gametoc.co.kr/news/articleView.html?idxno=113784
+https://www.gametoc.co.kr/news/articleView.html?idxno=113989
 https://www.gamevu.co.kr/news/articleView.html?idxno=62463
 https://www.gasnews.com/news/articleView.html?idxno=127905
 https://www.geconomy.co.kr/news/article.html?no=325939
@@ -3717,6 +3721,7 @@ https://www.mt.co.kr/stock/2026/12/07/2026120708313499618
 https://www.mt.co.kr/stock/2026/12/08/2026120817134965070
 https://www.mt.co.kr/stock/2026/12/10/2026121008552088518
 https://www.mt.co.kr/stock/2026/12/13/2026121116093196778
+https://www.mt.co.kr/stock/2026/12/14/2026121319452223149
 https://www.mt.co.kr/tech/2026/11/20/2026111920161827464
 https://www.mt.co.kr/tech/2026/11/22/2026112209300169702
 https://www.mt.co.kr/tech/2026/12/02/2026120207281952913

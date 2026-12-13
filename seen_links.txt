@@ -803,6 +803,7 @@ http://www.thevaluenews.co.kr/news/view.php?idx=204154
 http://www.ttlnews.com/news/articleView.html?idxno=3170146
 http://www.ttlnews.com/news/articleView.html?idxno=3170796
 http://www.ttlnews.com/news/articleView.html?idxno=3171834
+http://www.ttlnews.com/news/articleView.html?idxno=3171925
 http://www.ujeil.com/news/articleView.html?idxno=395502
 http://www.ujeil.com/news/articleView.html?idxno=395830
 http://www.ujeil.com/news/articleView.html?idxno=395890
@@ -1538,6 +1539,7 @@ https://www.ajunews.com/view/20261212003543883
 https://www.ajunews.com/view/20261212205257992
 https://www.ajunews.com/view/20261213120102148
 https://www.ajunews.com/view/20261213142937240
+https://www.ajunews.com/view/20261213213455352
 https://www.apnews.kr/news/articleView.html?idxno=3053330
 https://www.apnews.kr/news/articleView.html?idxno=3053405
 https://www.apnews.kr/news/articleView.html?idxno=3053415
@@ -4767,6 +4769,7 @@ https://www.tennis.co.kr/news/articleView.html?idxno=54445
 https://www.tfmedia.co.kr/news/article.html?no=209138
 https://www.tfmedia.co.kr/news/article.html?no=209307
 https://www.tfmedia.co.kr/news/article.html?no=209696
+https://www.tfmedia.co.kr/news/article.html?no=209710
 https://www.the-stock.kr/news/articleView.html?idxno=33999
 https://www.the-stock.kr/news/articleView.html?idxno=34036
 https://www.the-stock.kr/news/articleView.html?idxno=34058
@@ -4888,6 +4891,7 @@ https://www.thedailypost.kr/news/articleView.html?idxno=117539
 https://www.thedailypost.kr/news/articleView.html?idxno=117571
 https://www.thedailypost.kr/news/articleView.html?idxno=117729
 https://www.thedailypost.kr/news/articleView.html?idxno=117795
+https://www.thedailypost.kr/news/articleView.html?idxno=117905
 https://www.thedrive.co.kr/news/newsview.php?ncode=1065603211972381
 https://www.thefairnews.co.kr/news/articleView.html?idxno=95210
 https://www.thefairnews.co.kr/news/articleView.html?idxno=95370
@@ -5039,6 +5043,7 @@ https://www.topstarnews.net/news/articleView.html?idxno=16296931
 https://www.topstarnews.net/news/articleView.html?idxno=16297630
 https://www.topstarnews.net/news/articleView.html?idxno=16299197
 https://www.topstarnews.net/news/articleView.html?idxno=16299400
+https://www.topstarnews.net/news/articleView.html?idxno=16300078
 https://www.tournews21.com/news/articleView.html?idxno=149125
 https://www.ulsanpress.net/news/articleView.html?idxno=587341
 https://www.ulsanpress.net/news/articleView.html?idxno=587848
@@ -5174,6 +5179,7 @@ https://www.wikitree.co.kr/articles/1181168
 https://www.wikitree.co.kr/articles/1181900
 https://www.wikitree.co.kr/articles/1181974
 https://www.wikitree.co.kr/articles/1182401
+https://www.wikitree.co.kr/articles/1182889
 https://www.wolyo.co.kr/news/articleView.html?idxno=320889
 https://www.wolyo.co.kr/news/articleView.html?idxno=321198
 https://www.wolyo.co.kr/news/articleView.html?idxno=321356

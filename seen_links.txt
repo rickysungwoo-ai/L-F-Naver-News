@@ -1013,6 +1013,7 @@ https://biz.chosun.com/topics/law_firm/2026/11/29/WFDUHF6Q2ZF75CL4DHUUDN3D6Y/?ut
 https://biz.chosun.com/topics/law_firm/2026/12/15/SFJFYTXSYFDHPMDJKFHZ73ZK5A/?utm_source=naver&utm_medium=original&utm_campaign=biz
 https://biz.chosun.com/topics/topics_social/2026/11/23/26MBKPWK7VA4ZJDW7DU6YLDNTY/?utm_source=naver&utm_medium=original&utm_campaign=biz
 https://biz.chosun.com/topics/topics_social/2026/12/09/7WSRMR4YNJGORIKOBSQVXR7BLM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+https://biz.chosun.com/topics/topics_social/2026/12/20/JPTUIHNAEJCZ7HN5SLDTQ54UIY/?utm_source=naver&utm_medium=original&utm_campaign=biz
 https://biz.heraldcorp.com/article/10941327?ref=naver
 https://biz.heraldcorp.com/article/10942177?ref=naver
 https://biz.heraldcorp.com/article/10942547?ref=naver
@@ -1285,6 +1286,7 @@ https://it.chosun.com/news/articleView.html?idxno=3000000003071
 https://it.chosun.com/news/articleView.html?idxno=3000000003089
 https://it.chosun.com/news/articleView.html?idxno=3000000003183
 https://it.chosun.com/news/articleView.html?idxno=3000000003258
+https://it.chosun.com/news/articleView.html?idxno=3000000003411
 https://it.chosun.com/news/articleView.html?idxno=3000000003628
 https://it.chosun.com/news/articleView.html?idxno=3000000003753
 https://it.chosun.com/news/articleView.html?idxno=3000000003785
@@ -1974,9 +1976,11 @@ https://www.businesspost.co.kr/BP?command=article_view&num=454366
 https://www.businesspost.co.kr/BP?command=article_view&num=454369
 https://www.businesspost.co.kr/BP?command=article_view&num=454440
 https://www.businesspost.co.kr/BP?command=article_view&num=454509
+https://www.businesspost.co.kr/BP?command=article_view&num=454614
 https://www.businesspost.co.kr/BP?command=article_view&num=454677
 https://www.businesspost.co.kr/BP?command=article_view&num=454795
 https://www.businesspost.co.kr/BP?command=article_view&num=454842
+https://www.businesspost.co.kr/BP?command=article_view&num=454853
 https://www.catchnews.kr/news/articleView.html?idxno=130781
 https://www.catchnews.kr/news/articleView.html?idxno=131058
 https://www.catchnews.kr/news/articleView.html?idxno=131431
@@ -3003,6 +3007,7 @@ https://www.g-enews.com/view.php?ud=2026121820440921772bd56fbc3c_1
 https://www.g-enews.com/view.php?ud=2026121911131062792bd56fbc3c_1
 https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1
 https://www.g-enews.com/view.php?ud=202612191237099912fbbec65dfb_1
+https://www.g-enews.com/view.php?ud=2026121920205419352bd56fbc3c_1
 https://www.gametoc.co.kr/news/articleView.html?idxno=113308
 https://www.gametoc.co.kr/news/articleView.html?idxno=113784
 https://www.gametoc.co.kr/news/articleView.html?idxno=113989
@@ -3374,6 +3379,7 @@ https://www.jasm.co.kr/news/view/327627/?sc=Naver
 https://www.jasm.co.kr/news/view/327820/?sc=Naver
 https://www.jasm.co.kr/news/view/328066/?sc=Naver
 https://www.jasm.co.kr/news/view/328093/?sc=Naver
+https://www.jasm.co.kr/news/view/328620/?sc=Naver
 https://www.jasm.co.kr/news/view/328681/?sc=Naver
 https://www.jbnews.com/news/articleView.html?idxno=1516416
 https://www.jbnews.com/news/articleView.html?idxno=1516465
@@ -4250,6 +4256,7 @@ https://www.news1.kr/finance/general-stock/6377387
 https://www.news1.kr/finance/general-stock/6381038
 https://www.news1.kr/finance/general-stock/6381254
 https://www.news1.kr/finance/general-stock/6383756
+https://www.news1.kr/finance/general-stock/6392025
 https://www.news1.kr/finance/insurance-card/6380103
 https://www.news1.kr/finance/market-exr/6362675
 https://www.news1.kr/finance/market-exr/6362782
@@ -4266,6 +4273,7 @@ https://www.news1.kr/finance/market-exr/6385503
 https://www.news1.kr/finance/market-exr/6385886
 https://www.news1.kr/finance/market-exr/6391184
 https://www.news1.kr/finance/market-exr/6391573
+https://www.news1.kr/finance/market-exr/6392098
 https://www.news1.kr/industry/auto-industry/6360029
 https://www.news1.kr/industry/auto-industry/6360832
 https://www.news1.kr/industry/company/6361814
@@ -4313,6 +4321,7 @@ https://www.news1.kr/politics/assembly/6384739
 https://www.news1.kr/politics/president/6382283
 https://www.news1.kr/politics/president/6385126
 https://www.news1.kr/realestate/general/6384084
+https://www.news1.kr/realestate/general/6391915
 https://www.news1.kr/society/court-prosecution/6363437
 https://www.news1.kr/society/court-prosecution/6367667
 https://www.news1.kr/world/usa-canada/6363490
@@ -5976,7 +5985,10 @@ https://www.yna.co.kr/view/AKR20261214125500054?input=1195m
 https://www.yna.co.kr/view/AKR20261215066800008?input=1195m
 https://www.yna.co.kr/view/AKR20261217086400008?input=1195m
 https://www.yna.co.kr/view/AKR20261218038051008?input=1195m
+https://www.yna.co.kr/view/AKR20261218135200017?input=1195m
 https://www.yna.co.kr/view/AKR20261218177700003?input=1195m
+https://www.yna.co.kr/view/AKR20261219026300003?input=1195m
+https://www.yna.co.kr/view/AKR20261219048900004?input=1195m
 https://www.yna.co.kr/view/AKR20261219055600108?input=1195m
 https://www.yna.co.kr/view/PYH20261207125400064?input=1196m
 https://www.yna.co.kr/view/PYH20261207126300064?input=1196m

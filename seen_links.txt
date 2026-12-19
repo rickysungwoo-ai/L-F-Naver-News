@@ -555,6 +555,8 @@ http://www.kjdaily.com/article.php?aid=1797519916695798276
 http://www.kjdaily.com/article.php?aid=1797521951695803276
 http://www.kjdaily.com/article.php?aid=1797651695695820276
 http://www.kjdaily.com/article.php?aid=1797653578695826276
+http://www.kjdaily.com/article.php?aid=1797692761695833276
+http://www.kjdaily.com/article.php?aid=1797693029695831276
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261123.22004006769
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261122.99099006728
 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261124.99099007487
@@ -3715,6 +3717,7 @@ https://www.kmib.co.kr/article/20261210502401
 https://www.kmib.co.kr/article/20261213500809
 https://www.kmib.co.kr/article/20261213501522
 https://www.kmib.co.kr/article/20261216502463
+https://www.kmib.co.kr/article/20261219500100
 https://www.knnews.co.kr/news/articleView.php?idxno=1556157
 https://www.koreaittimes.com/news/articleView.html?idxno=159683
 https://www.koreareport.co.kr/news/articleView.html?idxno=54876
@@ -5392,6 +5395,7 @@ https://www.tfmedia.co.kr/news/article.html?no=209138
 https://www.tfmedia.co.kr/news/article.html?no=209307
 https://www.tfmedia.co.kr/news/article.html?no=209696
 https://www.tfmedia.co.kr/news/article.html?no=209710
+https://www.tfmedia.co.kr/news/article.html?no=209885
 https://www.the-stock.kr/news/articleView.html?idxno=33999
 https://www.the-stock.kr/news/articleView.html?idxno=34036
 https://www.the-stock.kr/news/articleView.html?idxno=34058
@@ -5615,6 +5619,7 @@ https://www.thepublic.kr/news/articleView.html?idxno=330134
 https://www.thepublic.kr/news/articleView.html?idxno=330747
 https://www.thepublic.kr/news/articleView.html?idxno=332156
 https://www.thereport.co.kr/news/articleView.html?idxno=94140
+https://www.thereport.co.kr/news/articleView.html?idxno=94519
 https://www.thesportstimes.co.kr/news/articleView.html?idxno=377729
 https://www.thesportstimes.co.kr/news/articleView.html?idxno=377806
 https://www.thesportstimes.co.kr/news/articleView.html?idxno=378243

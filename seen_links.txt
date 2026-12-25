@@ -62,6 +62,7 @@ http://www.4th.kr/news/articleView.html?idxno=2124676
 http://www.4th.kr/news/articleView.html?idxno=2124731
 http://www.4th.kr/news/articleView.html?idxno=2124834
 http://www.4th.kr/news/articleView.html?idxno=2124887
+http://www.4th.kr/news/articleView.html?idxno=2124954
 http://www.apparelnews.co.kr/news/news_view/?idx=229306
 http://www.apparelnews.co.kr/news/news_view/?idx=229493
 http://www.areyou.co.kr/news/articleView.html?idxno=100176
@@ -1459,6 +1460,7 @@ https://it.chosun.com/news/articleView.html?idxno=3000000003411
 https://it.chosun.com/news/articleView.html?idxno=3000000003628
 https://it.chosun.com/news/articleView.html?idxno=3000000003753
 https://it.chosun.com/news/articleView.html?idxno=3000000003785
+https://it.chosun.com/news/articleView.html?idxno=3000000004107
 https://it.chosun.com/news/articleView.html?idxno=3000000004109
 https://it.donga.com/109957/
 https://it.donga.com/110023/
@@ -2491,6 +2493,7 @@ https://www.dailian.co.kr/news/view/1729204/?sc=Naver
 https://www.dailian.co.kr/news/view/1729456/?sc=Naver
 https://www.dailian.co.kr/news/view/1730342/?sc=Naver
 https://www.dailian.co.kr/news/view/1731776/?sc=Naver
+https://www.dailian.co.kr/news/view/1731794/?sc=Naver
 https://www.dailian.co.kr/news/view/1731808/?sc=Naver
 https://www.dailybrief.co.kr/news/articleView.html?idxno=7376
 https://www.dailybrief.co.kr/news/articleView.html?idxno=7548
@@ -3192,6 +3195,7 @@ https://www.financialpost.co.kr/news/articleView.html?idxno=307744
 https://www.financialpost.co.kr/news/articleView.html?idxno=308546
 https://www.financialpost.co.kr/news/articleView.html?idxno=308553
 https://www.financialpost.co.kr/news/articleView.html?idxno=308766
+https://www.financialpost.co.kr/news/articleView.html?idxno=308851
 https://www.fnnews.com/news/202611191046458427
 https://www.fnnews.com/news/202611191449356076
 https://www.fnnews.com/news/202611191818116892
@@ -3889,6 +3893,7 @@ https://www.jnilbo.com/news/articleView.html?idxno=90000094776
 https://www.jnilbo.com/news/articleView.html?idxno=90000094834
 https://www.jnilbo.com/news/articleView.html?idxno=90000095114
 https://www.jnilbo.com/news/articleView.html?idxno=90000096445
+https://www.jnilbo.com/news/articleView.html?idxno=90000098340
 https://www.job-post.co.kr/news/articleView.html?idxno=239367
 https://www.job-post.co.kr/news/articleView.html?idxno=239631
 https://www.job-post.co.kr/news/articleView.html?idxno=239642
@@ -4256,6 +4261,7 @@ https://www.koreareport.co.kr/news/articleView.html?idxno=56294
 https://www.kpanews.co.kr/news/articleView.html?idxno=549743
 https://www.kpanews.co.kr/news/articleView.html?idxno=550513
 https://www.kpanews.co.kr/news/articleView.html?idxno=551672
+https://www.kpinews.kr/newsView/1065558105631349
 https://www.kpinews.kr/newsView/1065563104276616
 https://www.kpinews.kr/newsView/1065580259285894
 https://www.kpinews.kr/newsView/1065590293615027
@@ -4896,6 +4902,7 @@ https://www.news1.kr/realestate/general/6391915
 https://www.news1.kr/society/court-prosecution/6363437
 https://www.news1.kr/society/court-prosecution/6367667
 https://www.news1.kr/society/court-prosecution/6397824
+https://www.news1.kr/sports/soccer/6398725
 https://www.news1.kr/world/usa-canada/6363490
 https://www.news2day.co.kr/article/20261119500009
 https://www.news2day.co.kr/article/20261119500038
@@ -5116,6 +5123,7 @@ https://www.newsis.com/view/NISX20261222_0003918446
 https://www.newsis.com/view/NISX20261222_0003919000
 https://www.newsis.com/view/NISX20261222_0003919376
 https://www.newsis.com/view/NISX20261222_0003920061
+https://www.newsis.com/view/NISX20261223_0003921841
 https://www.newsis.com/view/NISX20261224_0003922631
 https://www.newsis.com/view/NISX20261224_0003923517
 https://www.newsis.com/view/NISX20261225_0003923831
@@ -6662,6 +6670,7 @@ https://www.wolyo.co.kr/news/articleView.html?idxno=321681
 https://www.wolyo.co.kr/news/articleView.html?idxno=321723
 https://www.wolyo.co.kr/news/articleView.html?idxno=321785
 https://www.wolyo.co.kr/news/articleView.html?idxno=322464
+https://www.wolyo.co.kr/news/articleView.html?idxno=322713
 https://www.womaneconomy.co.kr/news/articleView.html?idxno=261515
 https://www.womaneconomy.co.kr/news/articleView.html?idxno=261866
 https://www.womaneconomy.co.kr/news/articleView.html?idxno=261933

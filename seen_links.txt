@@ -2340,6 +2340,7 @@ https://www.cbci.co.kr/news/articleView.html?idxno=639111
 https://www.cbci.co.kr/news/articleView.html?idxno=639159
 https://www.cbci.co.kr/news/articleView.html?idxno=639177
 https://www.cbci.co.kr/news/articleView.html?idxno=639291
+https://www.cbci.co.kr/news/articleView.html?idxno=639388
 https://www.ccdailynews.com/news/articleView.html?idxno=2453111
 https://www.ccdailynews.com/news/articleView.html?idxno=2454385
 https://www.ccdailynews.com/news/articleView.html?idxno=2455822
@@ -5158,8 +5159,10 @@ https://www.newsis.com/view/NISX20261222_0003918446
 https://www.newsis.com/view/NISX20261222_0003919000
 https://www.newsis.com/view/NISX20261222_0003919376
 https://www.newsis.com/view/NISX20261222_0003920061
+https://www.newsis.com/view/NISX20261223_0003921533
 https://www.newsis.com/view/NISX20261223_0003921841
 https://www.newsis.com/view/NISX20261224_0003922631
+https://www.newsis.com/view/NISX20261224_0003923261
 https://www.newsis.com/view/NISX20261224_0003923517
 https://www.newsis.com/view/NISX20261225_0003923831
 https://www.newsis.com/view/NISX20261225_0003924044
@@ -6375,6 +6378,7 @@ https://www.theguru.co.kr/news/article.html?no=111469
 https://www.theguru.co.kr/news/article.html?no=111486
 https://www.theguru.co.kr/news/article.html?no=111541
 https://www.theguru.co.kr/news/article.html?no=111545
+https://www.theguru.co.kr/news/article.html?no=111551
 https://www.thelec.kr/news/articleView.html?idxno=65684
 https://www.thelec.kr/news/articleView.html?idxno=65705
 https://www.thelec.kr/news/articleView.html?idxno=65723
